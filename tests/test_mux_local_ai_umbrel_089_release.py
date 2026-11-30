@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -15,6 +16,20 @@ import mux_local_ai_umbrel_089_release as gate
 
 
 class SupportReleaseTests(unittest.TestCase):
+    def test_absolute_path_import_admits_real_release_in_a_fresh_isolated_process(self):
+        code = """
+import importlib.util
+import pathlib
+import sys
+root = pathlib.Path(sys.argv[1])
+spec = importlib.util.spec_from_file_location('isolated_mux_089_gate', root / 'scripts/mux_local_ai_umbrel_089_release.py')
+gate = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(gate)
+assert gate.validate(root)['version'] == gate.VERSIONS[gate.record(root)[0]['channel']]
+"""
+        result = subprocess.run([sys.executable, "-I", "-c", code, str(ROOT)], capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
     def fixture(self):
         temporary = tempfile.TemporaryDirectory()
         self.addCleanup(temporary.cleanup)

@@ -3,6 +3,13 @@ import copy
 import json
 from pathlib import Path
 import stat
+import sys
+
+# Historical catalogue gates load this module by its absolute file path.
+# Resolve its trusted sibling validators even in an isolated test process.
+SCRIPTS = str(Path(__file__).resolve().parent)
+if SCRIPTS not in sys.path:
+    sys.path.insert(0, SCRIPTS)
 
 import mux_local_ai_umbrel_successor_release as previous
 import mux_local_ai_umbrel_089_evidence as evidence
