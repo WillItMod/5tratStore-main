@@ -1,0 +1,442 @@
+{
+  "DEV-amd64": {
+    "allHistoricalRuntimeLayersInspected": true,
+    "allLayerDigestsAndDiffIDsVerified": true,
+    "applicationPythonSourcesSourceMapsModelWeightsPrivateKeysAbsent": true,
+    "architecture": "amd64",
+    "configDigest": "sha256:e980bff8fa019f56813aa7667a57047b06850e1914372a6ce69f147ac3e4d810",
+    "containerExecutionPerformed": false,
+    "distroPythonFilesVerified": [
+      "usr/share/gcc/python/libstdcxx/__init__.py",
+      "usr/share/gcc/python/libstdcxx/v6/__init__.py",
+      "usr/share/gcc/python/libstdcxx/v6/printers.py",
+      "usr/share/gcc/python/libstdcxx/v6/xmethods.py",
+      "usr/share/gdb/auto-load/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30-gdb.py"
+    ],
+    "imageRef": "ghcr.io/willitmod/5tratmux-app:0.9.87-umbrel-dev@sha256:8c75c03c80174c67fd1eaedf5028b5ac521ffb60b550227a90322dbeee2064e4",
+    "inferencePerformanceQualified": false,
+    "layers": [
+      {
+        "diffId": "sha256:1d69a5fd31932841d7825ef4780c06f008eea65aaa9f3110fe09d5832ed5c7d8",
+        "digest": "sha256:240bdbbce9597216ea1802ad15bf9d88be22c23a50a7391e13bb733562530d59",
+        "regularFilesInspected": 3262,
+        "size": 30925100
+      },
+      {
+        "diffId": "sha256:45c511055998d8c743ff1c52bb1c58fb12ba30614ccbd7cb130b84c5a7aed3f8",
+        "digest": "sha256:f13078cac43a9c094abb9204d57ffbcad6dff22c8af920b161d37aef2d6db7ba",
+        "regularFilesInspected": 0,
+        "size": 95
+      },
+      {
+        "diffId": "sha256:05068d77b2bacc83b7078433c314afbdd414991ea136f6a3d151497d9fccba00",
+        "digest": "sha256:bf5e48e2e6647ef8975740797436ab2a16f391e0247c9c1d868269eb34156606",
+        "regularFilesInspected": 221,
+        "size": 19105446
+      },
+      {
+        "diffId": "sha256:2dec81eaf632f601c3462ddc042af1321971990f0cfd1ae887a96a9148bc45e1",
+        "digest": "sha256:208b962c8a5e28fa6231711b043380729da19f8fcd47c5e9f24e32e189b8fe4e",
+        "regularFilesInspected": 1,
+        "size": 17189771
+      },
+      {
+        "diffId": "sha256:6bacc26f6baa9f8a3794ca45e42c7a49b5b53148ef51e58935713ea602aea74a",
+        "digest": "sha256:96bd2b35a9e0eba8c4dccd7c0495385d30d9953b144d2d2ab72a0191caf070fd",
+        "regularFilesInspected": 57,
+        "size": 14697938
+      },
+      {
+        "diffId": "sha256:c7d05591340aecbef4f5ce2a6d2dec10e26f109ed82982fab7fffbb1091a9bfa",
+        "digest": "sha256:5980ccb936928517f551e4411a8f026d12788ed2d7b416e96db36fe99987406e",
+        "regularFilesInspected": 1,
+        "size": 9202195
+      }
+    ],
+    "manifestDigest": "sha256:8b533bbcf854d0fb05606135891994de636e80fc2ee3f59ef0635a9aea35acb7",
+    "modelInferencePerformed": false,
+    "noBuildCacheContent": true,
+    "productionTargetsTouched": false,
+    "requiredELFExecutables": {
+      "app/5tratmux": "8164efde3ff6d1b20736550854822ff74899fcb4b3bad797e44479ed29991041"
+    },
+    "requiredStaticAssets": {
+      "app/static/app.css": "9e9eee2e01bd547a0e4a0526e8f7d30b9c3318fb3b5bfc46fc764aa45eb9243c",
+      "app/static/app.js": "e2f5af9be8479baac04a44022bef9b8cad3c0a88a9f4d503d6bbc0aca95a059a",
+      "app/static/index.html": "7084b8a6be07b252ac42ff61002fc83d0b66f2a2f70bd8dd5451f9521b62eec0"
+    },
+    "scope": "distributed-runtime-layer-protection-only",
+    "source": {
+      "sourceRevision": "07a36c699b9da74614b4fa7e5abfebef9e5f6ced",
+      "sourceTree": "0a6956e42c21cb5e665e07dfe8a8b2c2033fabbc"
+    }
+  },
+  "DEV-arm64": {
+    "allHistoricalRuntimeLayersInspected": true,
+    "allLayerDigestsAndDiffIDsVerified": true,
+    "applicationPythonSourcesSourceMapsModelWeightsPrivateKeysAbsent": true,
+    "architecture": "arm64",
+    "configDigest": "sha256:c588c90470bd2cc169cb62fe37231c87066e04f8023ea00d5bf90c599129b7bc",
+    "containerExecutionPerformed": false,
+    "distroPythonFilesVerified": [
+      "usr/share/gcc/python/libstdcxx/__init__.py",
+      "usr/share/gcc/python/libstdcxx/v6/__init__.py",
+      "usr/share/gcc/python/libstdcxx/v6/printers.py",
+      "usr/share/gcc/python/libstdcxx/v6/xmethods.py",
+      "usr/share/gdb/auto-load/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.30-gdb.py"
+    ],
+    "imageRef": "ghcr.io/willitmod/5tratmux-app:0.9.87-umbrel-dev@sha256:8c75c03c80174c67fd1eaedf5028b5ac521ffb60b550227a90322dbeee2064e4",
+    "inferencePerformanceQualified": false,
+    "layers": [
+      {
+        "diffId": "sha256:dca69811453d69d10b6c0345a5c49147162abe20a2f77802d66efc60667949ea",
+        "digest": "sha256:c75f989a229d12b2d2613a5997de9ff3546f664c22da9248720033a2410220f6",
+        "regularFilesInspected": 3262,
+        "size": 28137179
+      },
+      {
+        "diffId": "sha256:58aa29bc5f35276c8c53c8c32c454cf285455f132511293f54fffefb35e51451",
+        "digest": "sha256:f3dac7c91123579a89c32b2cae7ab1cb10dfacb9efa38793d5bcc3ad9a9cf3ac",
+        "regularFilesInspected": 0,
+        "size": 93
+      },
+      {
+        "diffId": "sha256:1345d43032a34b192d37fcd375473ae1f102a9c9ad8612e07692d599c2e31fde",
+        "digest": "sha256:28ec63eede8c3f1a09b75865daf3df03a593ed20b7ce0f457de710052303113c",
+        "regularFilesInspected": 208,
+        "size": 18331160
+      },
+      {
+        "diffId": "sha256:bfa9610dd9f399ece9d0b27459fe1f16191b7644cbcba8c42fb23ad093bf8288",
+        "digest": "sha256:48327d5b8ae78b2c9e07f7c9e662cf762e8eb7e10ea99c7a297468e0d0dd0aa1",
+        "regularFilesInspected": 1,
+        "size": 16514990
+      },
+      {
+        "diffId": "sha256:786a3516d7b75ed0df3f74dabf0badbcfcff470da9f3c6492a5fc550afd1f5b9",
+        "digest": "sha256:f45b2321a8857769601bc050486c90b53c78452b95d4b2a5687d5cbae33e1a29",
+        "regularFilesInspected": 57,
+        "size": 14274318
+      },
+      {
+        "diffId": "sha256:e6405648082789060bb1d91cf899e5c716479f9c16be49db6a5fc63ec1f20873",
+        "digest": "sha256:1f18ca6951656365af584bde61cb21172980e084ad1a446389afcccd9b7649d7",
+        "regularFilesInspected": 1,
+        "size": 7787401
+      }
+    ],
+    "manifestDigest": "sha256:c500c540a6133b9d958869b311a2af20874892187fe7ed6d89962c124cf41688",
+    "modelInferencePerformed": false,
+    "noBuildCacheContent": true,
+    "productionTargetsTouched": false,
+    "requiredELFExecutables": {
+      "app/5tratmux": "2bda6e001f4d8b16afc3fa3effe46ae8b53574052d5553f2309b685750b816af"
+    },
+    "requiredStaticAssets": {
+      "app/static/app.css": "9e9eee2e01bd547a0e4a0526e8f7d30b9c3318fb3b5bfc46fc764aa45eb9243c",
+      "app/static/app.js": "e2f5af9be8479baac04a44022bef9b8cad3c0a88a9f4d503d6bbc0aca95a059a",
+      "app/static/index.html": "7084b8a6be07b252ac42ff61002fc83d0b66f2a2f70bd8dd5451f9521b62eec0"
+    },
+    "scope": "distributed-runtime-layer-protection-only",
+    "source": {
+      "sourceRevision": "07a36c699b9da74614b4fa7e5abfebef9e5f6ced",
+      "sourceTree": "0a6956e42c21cb5e665e07dfe8a8b2c2033fabbc"
+    }
+  },
+  "LOCAL_AI-amd64": {
+    "allHistoricalRuntimeLayersInspected": true,
+    "allLayerDigestsAndDiffIDsVerified": true,
+    "applicationPythonSourcesSourceMapsModelWeightsPrivateKeysAbsent": true,
+    "architecture": "amd64",
+    "configDigest": "sha256:1876e73dd8af2d63286d0e3588b245a09e1ae8ab930ee1aa4c78b11d8d5610b3",
+    "containerExecutionPerformed": false,
+    "distroPythonFilesVerified": [
+      "usr/share/gcc/python/libstdcxx/__init__.py",
+      "usr/share/gcc/python/libstdcxx/v6/__init__.py",
+      "usr/share/gcc/python/libstdcxx/v6/printers.py",
+      "usr/share/gcc/python/libstdcxx/v6/xmethods.py",
+      "usr/share/gdb/auto-load/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30-gdb.py"
+    ],
+    "imageRef": "ghcr.io/willitmod/5tratmux-app:local-ai-0.1.11-umbrel@sha256:1d43ac1c696733f4d2eb3097b4c8ea501091be0489921ebf53a44fffe333314f",
+    "inferencePerformanceQualified": false,
+    "layers": [
+      {
+        "diffId": "sha256:e58989146fcec76699871403b9897b5c014af1ccd85f5a9300a215e7975525d7",
+        "digest": "sha256:67b35e2311e8dc96d6fade11626d5bd42078bdea2000a646afdec66619a428ad",
+        "regularFilesInspected": 3263,
+        "size": 30943800
+      },
+      {
+        "diffId": "sha256:578d1b0cb748e09c3bd0d85dbfaa1f1f3d0f9239798b8e89d822279f35dea29f",
+        "digest": "sha256:4c14ddd5fba9f9cdd56f1c58b52e115f3af8188556af093a9e762340710cbf41",
+        "regularFilesInspected": 226,
+        "size": 3933408
+      },
+      {
+        "diffId": "sha256:1c1eb7d02ead7bbd7894e2bbb108c812c4089c04ad129639eacddea3407ce6e6",
+        "digest": "sha256:ca0dfd2b589ea895517217716746b8f5257c312018e8838e33d86cd2427e4893",
+        "regularFilesInspected": 160,
+        "size": 773272
+      },
+      {
+        "diffId": "sha256:80cf75008224f6331371bc9f07639e094504b729f6137b4e4de537cc28e873bd",
+        "digest": "sha256:554efad126cb7366e138dda25c9490442209a976b282ce6b3b1fd69a113eb96c",
+        "regularFilesInspected": 1,
+        "size": 7044955
+      },
+      {
+        "diffId": "sha256:1118af5cf8259663a9fcde3a05f4aa9fc3caa6e999ba5ae8762ec453199ba31c",
+        "digest": "sha256:c91def650b69e3b0cf6eefa44b64b197fc45189729743149d2a153e0ab18b609",
+        "regularFilesInspected": 8,
+        "size": 14356469
+      },
+      {
+        "diffId": "sha256:57501a20f7b9a42709a26eeb4b04fa95bddc5737fa5b28c2f862c934f670f675",
+        "digest": "sha256:3ad75ade1c90452ac6aaa25ce2e4237a02007350c3eff675e5b33db5cab39826",
+        "regularFilesInspected": 1,
+        "size": 3295
+      },
+      {
+        "diffId": "sha256:aad37c38bf6010573859d6cda0536121ee3c3800df8c610b3e2110611491e444",
+        "digest": "sha256:e300e215c49525c99fb7da5dbca3108650e3d57b44b394f95eb9604ba4670866",
+        "regularFilesInspected": 10,
+        "size": 21404712
+      }
+    ],
+    "manifestDigest": "sha256:33fd976093e46271757c52f2cbe6fd5097c0a1141cf384fe4e2851d881450a8e",
+    "modelInferencePerformed": false,
+    "noBuildCacheContent": true,
+    "productionTargetsTouched": false,
+    "requiredELFExecutables": {
+      "opt/5tratmux-local-ai/bin/llama-server": "034a22de64cc6abf39039fcb29f3c3529c98a910c6b849b5fe15e768f2544fa4",
+      "opt/5tratmux-local-ai/bin/local-ai-service": "e04302f32338d5756bdd9a8454f6e22ca555177e9d5ab17aa82e7179600d1e67",
+      "usr/local/bin/local-ai-supervisor": "3fa2f1531cbd4b99ab3ee93c86da6f2cc99e0482e10702132c6d62341e45d44a"
+    },
+    "requiredStaticAssets": {},
+    "scope": "distributed-runtime-layer-protection-only",
+    "source": {
+      "sourceRevision": "07a36c699b9da74614b4fa7e5abfebef9e5f6ced",
+      "sourceTree": "0a6956e42c21cb5e665e07dfe8a8b2c2033fabbc"
+    }
+  },
+  "LOCAL_AI-arm64": {
+    "allHistoricalRuntimeLayersInspected": true,
+    "allLayerDigestsAndDiffIDsVerified": true,
+    "applicationPythonSourcesSourceMapsModelWeightsPrivateKeysAbsent": true,
+    "architecture": "arm64",
+    "configDigest": "sha256:013b202ab399cb11157c88a4c9bdcebfe2f07b3c1653e16d0000bb3f38f79e4a",
+    "containerExecutionPerformed": false,
+    "distroPythonFilesVerified": [
+      "usr/share/gcc/python/libstdcxx/__init__.py",
+      "usr/share/gcc/python/libstdcxx/v6/__init__.py",
+      "usr/share/gcc/python/libstdcxx/v6/printers.py",
+      "usr/share/gcc/python/libstdcxx/v6/xmethods.py",
+      "usr/share/gdb/auto-load/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.30-gdb.py"
+    ],
+    "imageRef": "ghcr.io/willitmod/5tratmux-app:local-ai-0.1.11-umbrel@sha256:1d43ac1c696733f4d2eb3097b4c8ea501091be0489921ebf53a44fffe333314f",
+    "inferencePerformanceQualified": false,
+    "layers": [
+      {
+        "diffId": "sha256:dca69811453d69d10b6c0345a5c49147162abe20a2f77802d66efc60667949ea",
+        "digest": "sha256:c75f989a229d12b2d2613a5997de9ff3546f664c22da9248720033a2410220f6",
+        "regularFilesInspected": 3262,
+        "size": 28137179
+      },
+      {
+        "diffId": "sha256:5292a29d044bcc5b63626b90578e7a22bc986bcab0cdfd5d9e98f063a200baad",
+        "digest": "sha256:e0f769397db8a8e1757a59959c6ca8cee4d97cbf2a0342b972ec33d21bed3cef",
+        "regularFilesInspected": 213,
+        "size": 3314130
+      },
+      {
+        "diffId": "sha256:d14fdea56bdaeab4bb484f57780fdfd6c999f4eb9df7eb1cfbcac9e36e4ab7e6",
+        "digest": "sha256:a20983dc3cd7973fbe79b7ea702265406f7704de442bbaac932eb06f585b5aa6",
+        "regularFilesInspected": 160,
+        "size": 586246
+      },
+      {
+        "diffId": "sha256:bd38491531926be69e9d9e6fc969ef780e73bc0a9e6359c50498247c7f027986",
+        "digest": "sha256:0f014ea45ef0d2ad1fc68df7a03d309e07debbf957a50e713324ccbd216fcc15",
+        "regularFilesInspected": 1,
+        "size": 6742897
+      },
+      {
+        "diffId": "sha256:61d8a9384b763de657cbe7ec24fb5bb755d0948ff164d272aa04e91dcba1e159",
+        "digest": "sha256:ee08ce20251e9a65fa3259a998bb7ada026dd4e5ee1cfb97ae767668b0957efa",
+        "regularFilesInspected": 8,
+        "size": 12617513
+      },
+      {
+        "diffId": "sha256:9ddae09ccc173992b7983e742e0b9468b14e1f2983ef4f584a1ea075e29b11f9",
+        "digest": "sha256:a9671a139bf51726bb959ca045957b190d4df01a65817b0dfe9c0482f9baf422",
+        "regularFilesInspected": 1,
+        "size": 2511
+      },
+      {
+        "diffId": "sha256:00a8e17efa929facd1207f4b92f81fcbceb3a12505d8ce304b7da2bbca1f7691",
+        "digest": "sha256:9bf0485c74056214ac6845e56cee046d9eb49b6a08cb0f46f2b5e867639fcf25",
+        "regularFilesInspected": 3,
+        "size": 19356577
+      }
+    ],
+    "manifestDigest": "sha256:e67e095d87b6c87020785ab63c82ca0e0f451aa7a537ff11ebb02e12bfdc5d96",
+    "modelInferencePerformed": false,
+    "noBuildCacheContent": true,
+    "productionTargetsTouched": false,
+    "requiredELFExecutables": {
+      "opt/5tratmux-local-ai/bin/llama-server": "e7a1fe417870f5bdbc826376ef1afae3986c8bb4de3dd3dce71e2ac4e2bf337b",
+      "opt/5tratmux-local-ai/bin/local-ai-service": "906fe2839875305addeabc0e5799823a92557c38d28a7e38444dd79a8385fe63",
+      "usr/local/bin/local-ai-supervisor": "13a59d4e14676c69efe9d13d4f73ad13bf125ed3c286571e9b96e3389f81c0b3"
+    },
+    "requiredStaticAssets": {},
+    "scope": "distributed-runtime-layer-protection-only",
+    "source": {
+      "sourceRevision": "07a36c699b9da74614b4fa7e5abfebef9e5f6ced",
+      "sourceTree": "0a6956e42c21cb5e665e07dfe8a8b2c2033fabbc"
+    }
+  },
+  "MAIN-amd64": {
+    "allHistoricalRuntimeLayersInspected": true,
+    "allLayerDigestsAndDiffIDsVerified": true,
+    "applicationPythonSourcesSourceMapsModelWeightsPrivateKeysAbsent": true,
+    "architecture": "amd64",
+    "configDigest": "sha256:7ef31585a2797e5b3cbcb4ba836be8372931ed3ab2b5c12411de0407c4d8f3e6",
+    "containerExecutionPerformed": false,
+    "distroPythonFilesVerified": [
+      "usr/share/gcc/python/libstdcxx/__init__.py",
+      "usr/share/gcc/python/libstdcxx/v6/__init__.py",
+      "usr/share/gcc/python/libstdcxx/v6/printers.py",
+      "usr/share/gcc/python/libstdcxx/v6/xmethods.py",
+      "usr/share/gdb/auto-load/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30-gdb.py"
+    ],
+    "imageRef": "ghcr.io/willitmod/5tratmux-app:0.9.87-umbrel@sha256:fff062362d914279dbbb209b2e9c74ac8e1b2f12066946038f15b83b9328c5a0",
+    "inferencePerformanceQualified": false,
+    "layers": [
+      {
+        "diffId": "sha256:1d69a5fd31932841d7825ef4780c06f008eea65aaa9f3110fe09d5832ed5c7d8",
+        "digest": "sha256:240bdbbce9597216ea1802ad15bf9d88be22c23a50a7391e13bb733562530d59",
+        "regularFilesInspected": 3262,
+        "size": 30925100
+      },
+      {
+        "diffId": "sha256:45c511055998d8c743ff1c52bb1c58fb12ba30614ccbd7cb130b84c5a7aed3f8",
+        "digest": "sha256:f13078cac43a9c094abb9204d57ffbcad6dff22c8af920b161d37aef2d6db7ba",
+        "regularFilesInspected": 0,
+        "size": 95
+      },
+      {
+        "diffId": "sha256:05068d77b2bacc83b7078433c314afbdd414991ea136f6a3d151497d9fccba00",
+        "digest": "sha256:bf5e48e2e6647ef8975740797436ab2a16f391e0247c9c1d868269eb34156606",
+        "regularFilesInspected": 221,
+        "size": 19105446
+      },
+      {
+        "diffId": "sha256:2dec81eaf632f601c3462ddc042af1321971990f0cfd1ae887a96a9148bc45e1",
+        "digest": "sha256:208b962c8a5e28fa6231711b043380729da19f8fcd47c5e9f24e32e189b8fe4e",
+        "regularFilesInspected": 1,
+        "size": 17189771
+      },
+      {
+        "diffId": "sha256:6bacc26f6baa9f8a3794ca45e42c7a49b5b53148ef51e58935713ea602aea74a",
+        "digest": "sha256:96bd2b35a9e0eba8c4dccd7c0495385d30d9953b144d2d2ab72a0191caf070fd",
+        "regularFilesInspected": 57,
+        "size": 14697938
+      },
+      {
+        "diffId": "sha256:c7d05591340aecbef4f5ce2a6d2dec10e26f109ed82982fab7fffbb1091a9bfa",
+        "digest": "sha256:5980ccb936928517f551e4411a8f026d12788ed2d7b416e96db36fe99987406e",
+        "regularFilesInspected": 1,
+        "size": 9202195
+      }
+    ],
+    "manifestDigest": "sha256:62e214e36801bde8297fa89cfe3ab3e330ec9a05a173959436bc88ee6d8d3638",
+    "modelInferencePerformed": false,
+    "noBuildCacheContent": true,
+    "productionTargetsTouched": false,
+    "requiredELFExecutables": {
+      "app/5tratmux": "8164efde3ff6d1b20736550854822ff74899fcb4b3bad797e44479ed29991041"
+    },
+    "requiredStaticAssets": {
+      "app/static/app.css": "9e9eee2e01bd547a0e4a0526e8f7d30b9c3318fb3b5bfc46fc764aa45eb9243c",
+      "app/static/app.js": "e2f5af9be8479baac04a44022bef9b8cad3c0a88a9f4d503d6bbc0aca95a059a",
+      "app/static/index.html": "7084b8a6be07b252ac42ff61002fc83d0b66f2a2f70bd8dd5451f9521b62eec0"
+    },
+    "scope": "distributed-runtime-layer-protection-only",
+    "source": {
+      "sourceRevision": "07a36c699b9da74614b4fa7e5abfebef9e5f6ced",
+      "sourceTree": "0a6956e42c21cb5e665e07dfe8a8b2c2033fabbc"
+    }
+  },
+  "MAIN-arm64": {
+    "allHistoricalRuntimeLayersInspected": true,
+    "allLayerDigestsAndDiffIDsVerified": true,
+    "applicationPythonSourcesSourceMapsModelWeightsPrivateKeysAbsent": true,
+    "architecture": "arm64",
+    "configDigest": "sha256:763fa9d3ebbe2400e97643af1153dcbb844c196a5f04e128e17543e7e5f4fca7",
+    "containerExecutionPerformed": false,
+    "distroPythonFilesVerified": [
+      "usr/share/gcc/python/libstdcxx/__init__.py",
+      "usr/share/gcc/python/libstdcxx/v6/__init__.py",
+      "usr/share/gcc/python/libstdcxx/v6/printers.py",
+      "usr/share/gcc/python/libstdcxx/v6/xmethods.py",
+      "usr/share/gdb/auto-load/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.30-gdb.py"
+    ],
+    "imageRef": "ghcr.io/willitmod/5tratmux-app:0.9.87-umbrel@sha256:fff062362d914279dbbb209b2e9c74ac8e1b2f12066946038f15b83b9328c5a0",
+    "inferencePerformanceQualified": false,
+    "layers": [
+      {
+        "diffId": "sha256:dca69811453d69d10b6c0345a5c49147162abe20a2f77802d66efc60667949ea",
+        "digest": "sha256:c75f989a229d12b2d2613a5997de9ff3546f664c22da9248720033a2410220f6",
+        "regularFilesInspected": 3262,
+        "size": 28137179
+      },
+      {
+        "diffId": "sha256:58aa29bc5f35276c8c53c8c32c454cf285455f132511293f54fffefb35e51451",
+        "digest": "sha256:f3dac7c91123579a89c32b2cae7ab1cb10dfacb9efa38793d5bcc3ad9a9cf3ac",
+        "regularFilesInspected": 0,
+        "size": 93
+      },
+      {
+        "diffId": "sha256:1345d43032a34b192d37fcd375473ae1f102a9c9ad8612e07692d599c2e31fde",
+        "digest": "sha256:28ec63eede8c3f1a09b75865daf3df03a593ed20b7ce0f457de710052303113c",
+        "regularFilesInspected": 208,
+        "size": 18331160
+      },
+      {
+        "diffId": "sha256:bfa9610dd9f399ece9d0b27459fe1f16191b7644cbcba8c42fb23ad093bf8288",
+        "digest": "sha256:48327d5b8ae78b2c9e07f7c9e662cf762e8eb7e10ea99c7a297468e0d0dd0aa1",
+        "regularFilesInspected": 1,
+        "size": 16514990
+      },
+      {
+        "diffId": "sha256:786a3516d7b75ed0df3f74dabf0badbcfcff470da9f3c6492a5fc550afd1f5b9",
+        "digest": "sha256:f45b2321a8857769601bc050486c90b53c78452b95d4b2a5687d5cbae33e1a29",
+        "regularFilesInspected": 57,
+        "size": 14274318
+      },
+      {
+        "diffId": "sha256:e6405648082789060bb1d91cf899e5c716479f9c16be49db6a5fc63ec1f20873",
+        "digest": "sha256:1f18ca6951656365af584bde61cb21172980e084ad1a446389afcccd9b7649d7",
+        "regularFilesInspected": 1,
+        "size": 7787401
+      }
+    ],
+    "manifestDigest": "sha256:73dd1c1743219258d4257404533ae905d679288405d10ab1948430d6d4ee8d94",
+    "modelInferencePerformed": false,
+    "noBuildCacheContent": true,
+    "productionTargetsTouched": false,
+    "requiredELFExecutables": {
+      "app/5tratmux": "2bda6e001f4d8b16afc3fa3effe46ae8b53574052d5553f2309b685750b816af"
+    },
+    "requiredStaticAssets": {
+      "app/static/app.css": "9e9eee2e01bd547a0e4a0526e8f7d30b9c3318fb3b5bfc46fc764aa45eb9243c",
+      "app/static/app.js": "e2f5af9be8479baac04a44022bef9b8cad3c0a88a9f4d503d6bbc0aca95a059a",
+      "app/static/index.html": "7084b8a6be07b252ac42ff61002fc83d0b66f2a2f70bd8dd5451f9521b62eec0"
+    },
+    "scope": "distributed-runtime-layer-protection-only",
+    "source": {
+      "sourceRevision": "07a36c699b9da74614b4fa7e5abfebef9e5f6ced",
+      "sourceTree": "0a6956e42c21cb5e665e07dfe8a8b2c2033fabbc"
+    }
+  }
+}

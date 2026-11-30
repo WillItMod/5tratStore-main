@@ -1,0 +1,22 @@
+{
+  "architecture": "amd64",
+  "checks": {
+    "health": {
+      "app": "5tratMux",
+      "channel": "MAIN",
+      "observedAt": 1792507888,
+      "ok": true,
+      "version": "0.9.87"
+    },
+    "responsiveLayoutAssetVersions": true,
+    "statusResponse": true
+  },
+  "imageId": "sha256:8aa6ab02cfd5c5a2c5d332e68dea5bb8a469166a794941807df84bdca1f91fae",
+  "modelInference": false,
+  "network": "none",
+  "passed": true,
+  "physicalMinerActions": 0,
+  "priorContainersPreserved": true,
+  "publishedPorts": [],
+  "sourceCommit": "07a36c699b9da74614b4fa7e5abfebef9e5f6ced"
+}

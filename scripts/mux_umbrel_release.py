@@ -209,6 +209,12 @@ def validate_publication(root, release):
 
 
 def validate(root=ROOT, *, check_baseline=False):
+    if (root / "MUX-UMBREL-0.9.87-2026-11-30.json").exists():
+        assert not check_baseline, "0.9.87 retains the qualified historical releases"
+        import sys
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import mux_local_ai_umbrel_successor_release
+        return mux_local_ai_umbrel_successor_release.validate(root)
     if (root / "MUX-UMBREL-0.9.85-2026-10-20.json").exists():
         assert not check_baseline, "0.9.85 retains the qualified historical releases"
         import sys

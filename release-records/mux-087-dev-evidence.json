@@ -1,0 +1,151 @@
+{
+  "channel": "DEV",
+  "currentLayerProtection": {
+    "path": "release-records/mux-087-current-layer-protection.json",
+    "sha256": "7ad87d2172deda30594df63cc030d805bdd8e23f77b4a230249f0d9b32bbe05a"
+  },
+  "currentOperatorSmoke": {
+    "path": "release-records/mux-087-current-operator-smoke.json",
+    "sha256": "4e0ed4cad051ca0446fa145e2e331cd34c70b659bcac9f3926102f5c6074c9d4"
+  },
+  "imageGraph": {
+    "application": {
+      "imageRef": "ghcr.io/willitmod/5tratmux-app:0.9.87-umbrel-dev@sha256:8c75c03c80174c67fd1eaedf5028b5ac521ffb60b550227a90322dbeee2064e4",
+      "index": {
+        "path": "release-records/mux-087-dev-index.json",
+        "sha256": "8c75c03c80174c67fd1eaedf5028b5ac521ffb60b550227a90322dbeee2064e4"
+      },
+      "platforms": {
+        "amd64": {
+          "configuration": {
+            "path": "release-records/mux-087-dev-amd64-config.json",
+            "sha256": "e980bff8fa019f56813aa7667a57047b06850e1914372a6ce69f147ac3e4d810"
+          },
+          "manifest": {
+            "path": "release-records/mux-087-dev-amd64-manifest.json",
+            "sha256": "8b533bbcf854d0fb05606135891994de636e80fc2ee3f59ef0635a9aea35acb7"
+          }
+        },
+        "arm64": {
+          "configuration": {
+            "path": "release-records/mux-087-dev-arm64-config.json",
+            "sha256": "c588c90470bd2cc169cb62fe37231c87066e04f8023ea00d5bf90c599129b7bc"
+          },
+          "manifest": {
+            "path": "release-records/mux-087-dev-arm64-manifest.json",
+            "sha256": "c500c540a6133b9d958869b311a2af20874892187fe7ed6d89962c124cf41688"
+          }
+        }
+      }
+    },
+    "localAI": {
+      "imageRef": "ghcr.io/willitmod/5tratmux-app:local-ai-0.1.11-umbrel@sha256:1d43ac1c696733f4d2eb3097b4c8ea501091be0489921ebf53a44fffe333314f",
+      "index": {
+        "path": "release-records/mux-087-local-ai-index.json",
+        "sha256": "1d43ac1c696733f4d2eb3097b4c8ea501091be0489921ebf53a44fffe333314f"
+      },
+      "platforms": {
+        "amd64": {
+          "configuration": {
+            "path": "release-records/mux-087-local-ai-amd64-config.json",
+            "sha256": "1876e73dd8af2d63286d0e3588b245a09e1ae8ab930ee1aa4c78b11d8d5610b3"
+          },
+          "manifest": {
+            "path": "release-records/mux-087-local-ai-amd64-manifest.json",
+            "sha256": "33fd976093e46271757c52f2cbe6fd5097c0a1141cf384fe4e2851d881450a8e"
+          }
+        },
+        "arm64": {
+          "configuration": {
+            "path": "release-records/mux-087-local-ai-arm64-config.json",
+            "sha256": "013b202ab399cb11157c88a4c9bdcebfe2f07b3c1653e16d0000bb3f38f79e4a"
+          },
+          "manifest": {
+            "path": "release-records/mux-087-local-ai-arm64-manifest.json",
+            "sha256": "e67e095d87b6c87020785ab63c82ca0e0f451aa7a537ff11ebb02e12bfdc5d96"
+          }
+        }
+      }
+    }
+  },
+  "imageRef": "ghcr.io/willitmod/5tratmux-app:0.9.87-umbrel-dev@sha256:8c75c03c80174c67fd1eaedf5028b5ac521ffb60b550227a90322dbeee2064e4",
+  "kind": "mux087-retained-release-and-current-image-evidence",
+  "localAIImageRef": "ghcr.io/willitmod/5tratmux-app:local-ai-0.1.11-umbrel@sha256:1d43ac1c696733f4d2eb3097b4c8ea501091be0489921ebf53a44fffe333314f",
+  "qualificationScope": {
+    "allArchitectureInferencePerformanceAccepted": false,
+    "allArchitectureNativeExecution": false,
+    "allDistributedRuntimeLayersInspected": true,
+    "currentPublishedOperatorSmoke": true,
+    "currentRegistryIdentityVerified": true,
+    "historical085QualificationTransferred": false,
+    "liveASICAcceptance": false,
+    "liveUmbrelInstallationQualified": false,
+    "newModelInferenceInvocations": 0,
+    "physicalMinerActions": 0,
+    "retainedCompanionModelFreeQA": true,
+    "retainedNativeApplicationSmoke": true,
+    "retainedNativeSmokeRelabelledAsUmbrel": false
+  },
+  "schemaVersion": 1,
+  "semanticScope": {
+    "actualInferenceCases": 2,
+    "allArchitecturePerformanceAcceptance": false,
+    "intentProfileSha256": "33c0e891979599e623f590d180adff28ed3b0a1008698e811beb44bebbc3f819",
+    "modelId": "qwen3.5-4b",
+    "qualificationArchitecture": "native-amd64",
+    "retainedCorpusNewInferenceInvocations": 0,
+    "retainedPredecessorCasesReplayed": 25
+  },
+  "source": {
+    "sourceRevision": "07a36c699b9da74614b4fa7e5abfebef9e5f6ced",
+    "sourceTree": "0a6956e42c21cb5e665e07dfe8a8b2c2033fabbc"
+  },
+  "sourceProof": {
+    "ciObservation": {
+      "path": "release-records/mux-087-source-ci-observation.json",
+      "sha256": "2e851f39895b59960587400d2d39d2552e871291ae84913c4da870db98587209"
+    },
+    "commit": "760d1f8d61d37df36e0be866e38d710ec749d7f7",
+    "companionModelFreeProjection": {
+      "path": "release-records/mux-087-source-companion-model-free-projection.json",
+      "sha256": "b480bf19a4db5f12768592ddf809e85efb8e9f6a08d9fc7ca735ccdb942ebcc2"
+    },
+    "manifest": {
+      "path": "release-records/mux-087-source-manifest.json",
+      "sha256": "292301e5542f864fbf0a74c740fc8af17ead13dbdc555f056679d516f1474e0d"
+    },
+    "repository": "WillItMod/5tratMux_Build",
+    "retainedFiles": {
+      "app/amd64-smoke.json": {
+        "path": "release-records/mux-087-source-amd64-native-smoke.json",
+        "sha256": "a2396ada9148fae10fa42302eba48d0aff1b4af13862f8d90068a92b52cffdf0"
+      },
+      "app/arm64-smoke.json": {
+        "path": "release-records/mux-087-source-arm64-native-smoke.json",
+        "sha256": "c0435f5ea31531594a1345c55cfd72fc737e06a7a95ce29b19546ef157eabae7"
+      },
+      "companion/amd64-descriptor-review.json": {
+        "path": "release-records/mux-087-source-amd64-companion-descriptor-review.json",
+        "sha256": "f804693705c1ada491cee95c84eaa8eee249a36e065b008085910e58ecc895b6"
+      },
+      "companion/arm64-descriptor-review.json": {
+        "path": "release-records/mux-087-source-arm64-companion-descriptor-review.json",
+        "sha256": "b161c47bed3cc6a44f6b6ca104fbc53775751ba8a6cdafcc7c06338a065e7263"
+      },
+      "publication/registry.json": {
+        "path": "release-records/mux-087-source-registry-publication.json",
+        "sha256": "e80adad1b5ad6ac8f0e8972779c2f2cc8a286d3790779fa9b80f74cb3ebe9771"
+      },
+      "publication/stores.json": {
+        "path": "release-records/mux-087-source-store-publication.json",
+        "sha256": "ae1ee9d1df588d3da36d2a79ceeafd4c1c6cf6a52002e26e918aefe7f16d2c00"
+      },
+      "qualification/semantic-binding.json": {
+        "path": "release-records/mux-087-source-semantic-binding.json",
+        "sha256": "7f66e3538a31dbea0fe59e6619d92c2f26a1b084ee2066026f8e2bcbc30fcbf1"
+      }
+    },
+    "root": "outputs/mux087-final-release-proof-20261020"
+  },
+  "version": "0.9.87-dev"
+}

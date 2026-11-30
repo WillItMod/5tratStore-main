@@ -1,0 +1,34 @@
+{
+  "actualInferenceCasesOnThisProfile": 2,
+  "allArchitecturePerformanceAcceptance": false,
+  "allocationArchitecture": "AI interprets complete intent first; deterministic planner constructs and validates bounded allocations; model reviews the candidates.",
+  "discardedExperiment": "Model-generated fleet allocation forms failed qualification (preference and timeout failures, then final form-contract failure). They are absent from this release. Prior failure evidence remains on private immutable proof refs.",
+  "intentProfileSha256": "33c0e891979599e623f590d180adff28ed3b0a1008698e811beb44bebbc3f819",
+  "limitations": [
+    "Two targeted actual 4B interpretations used isolated synthetic warm-up capacity, not live mining.",
+    "The 25 retained raw predecessor outputs were replayed through the new validator, not regenerated.",
+    "Model-generated allocation forms were rejected; no claims for 0.8B or 2B intent.",
+    "Packaging, lifecycle and normal-update acceptance are separate release checks."
+  ],
+  "liveMiningAcceptance": false,
+  "modelId": "qwen3.5-4b",
+  "modelSha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+  "physicalMinerActions": 0,
+  "producerSourceCommit": "1f89fb9a522498374eb43dd23ea1d29e75d0751a",
+  "producerSourceTree": "304cd717a0c073b9a7c153e619c777e80b15bced",
+  "qualificationArchitecture": "native-amd64",
+  "retainedCorpusNewInferenceInvocations": 0,
+  "retainedPredecessorCasesReplayed": 25,
+  "retainedPredecessorProfile": "f1b40c192f38080ade19d8d523aefe891b2ac66f75af292a56666148089b212c",
+  "retainedProofCommit": "df903ae71e4ffd9ff332c402b868dac6224b2d3b",
+  "reviewFiles": {
+    "retained-first-three.json": "ee479d75dda8b764645c5183ceef00de77e6f6bd791f7f83d7795b34df6e25dc",
+    "retained-remaining-twenty-two.json": "0117431f2448f891c220fbe1c93a58144ce0ef79b1fc5153618080d8a1abc1db",
+    "targeted-two.json": "65e4e13fdd3bce88ebe24ebbf1d1af97042e28e54dfc9636388ce9947520ed3d"
+  },
+  "reviewScope": "semantic-model-profile",
+  "runtimeBinarySha256": "6adb3cb8a59cdcdf5a2ef4ed2683220d8da818ecb89f243e02912c37b8e3553a",
+  "targetedExportManifestSha256": "1ef48b76d6e7665a8447b2d0df1038b894324f45736338f14260a23c82e01498",
+  "targetedProofCommit": "27171b1d6eabecd6e2aae2517a602353d3643c5f",
+  "targetedProofPath": "outputs/mux087-targeted-qualification-20261020"
+}

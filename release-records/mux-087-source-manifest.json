@@ -1,0 +1,125 @@
+{
+  "files": {
+    "app/amd64-smoke.json": {
+      "bytes": 573,
+      "sha256": "a2396ada9148fae10fa42302eba48d0aff1b4af13862f8d90068a92b52cffdf0"
+    },
+    "app/arm64-smoke.json": {
+      "bytes": 573,
+      "sha256": "c0435f5ea31531594a1345c55cfd72fc737e06a7a95ce29b19546ef157eabae7"
+    },
+    "budget.json": {
+      "bytes": 160,
+      "sha256": "cdd86dd34022332d5ae22876f7d2618a5a1fe2381410e08e8637eb3277aaec70"
+    },
+    "builder/arm-export-recovery.json": {
+      "bytes": 29984,
+      "sha256": "137008eb74a3c7ec93cd1ade9fe59822e6498cf3359f8021e538f9169884cb24"
+    },
+    "builder/original-arm-export-failure.json": {
+      "bytes": 334,
+      "sha256": "e327531437cf3597584196d76e410c6514080bc8c1401105f27f1f487c34527b"
+    },
+    "builder/original-os-bundle-failure.json": {
+      "bytes": 501,
+      "sha256": "1e2d304d4582f874d43c6a748888b10cde7b2c60cce758d80e37ab7b66a50d9b"
+    },
+    "builder/os-bundle-recovery.json": {
+      "bytes": 1294,
+      "sha256": "95e7d2b0eecc01939ed176ef3efa7ee1e4aa4fb2318012403578180fc7eae4bc"
+    },
+    "builder/restoration.json": {
+      "bytes": 218,
+      "sha256": "2f8b0ecae3b56dcb2b7c59f84f7940be10e01567e39aa830afa9faf9fbbbcc8b"
+    },
+    "companion/amd64-descriptor-review.json": {
+      "bytes": 3660,
+      "sha256": "f804693705c1ada491cee95c84eaa8eee249a36e065b008085910e58ecc895b6"
+    },
+    "companion/amd64-model-free-qa.json": {
+      "bytes": 1706,
+      "sha256": "febcaf323d6163a86bb2aad20b9299822c341a6adac3828b5e02df93634be742"
+    },
+    "companion/arm64-descriptor-review.json": {
+      "bytes": 4689,
+      "sha256": "b161c47bed3cc6a44f6b6ca104fbc53775751ba8a6cdafcc7c06338a065e7263"
+    },
+    "companion/arm64-model-free-qa.json": {
+      "bytes": 1703,
+      "sha256": "0545a26ad47f2032bb76d7d653461fb45543c67edd708a72ee07768d710ac08d"
+    },
+    "installation/acceptance.json": {
+      "bytes": 1061,
+      "sha256": "b92161492774ef1910f0c89be8861c2eb1d517886294192ca66deab3f65233e2"
+    },
+    "installation/full-preservation-postcheck.json": {
+      "bytes": 1415,
+      "sha256": "83aa78413be21af960033d5c10ce4d577aa691fb164c12c13768a437bfb42889"
+    },
+    "installation/original-failed-dispatch.json": {
+      "bytes": 239,
+      "sha256": "b04f12d0d0145b3a242886207fac4616cd53d9e58b35f4b2db0105a5b6d3e04e"
+    },
+    "installation/original-install.stderr": {
+      "bytes": 171,
+      "sha256": "374d75dbe7219360ad4d5c030e759b566135cea05488a4f47b1574b949c66207"
+    },
+    "installation/timestamp-reconciliation.json": {
+      "bytes": 662,
+      "sha256": "5260e698a4ed060ed6d7e50e29bba34a531aa260a37c82274fd76bb7b61c1f8d"
+    },
+    "native/catalogue/index.json": {
+      "bytes": 386,
+      "sha256": "bba1e0939d31dee25fd560c787b1caed270f0012733c9b8c6e05421974849637"
+    },
+    "native/catalogue/index.sig.base64.json": {
+      "bytes": 187,
+      "sha256": "1367c725c79acca3238f63204bea7074af80d8af5a8a320f268a5f1257ba651b"
+    },
+    "native/local-ai-catalogue-receipt.json": {
+      "bytes": 1236,
+      "sha256": "1ac21d4569b03f6d8f45e86df9638819e6ffd5c5dccbfdcb08208827b2c1b829"
+    },
+    "native/local-ai-layer-audit.json": {
+      "bytes": 28484,
+      "sha256": "69a4f0e904aff109df8aa731f113e73f059a3f9e6616b457ff48b9f760375358"
+    },
+    "native/local-ai-model-free-qa.json": {
+      "bytes": 1470,
+      "sha256": "1b90aef4500b47595cce95d7c2d5a99777214cf09bfdeb60b77880dfcf8607aa"
+    },
+    "native/signing-receipt.json": {
+      "bytes": 4261,
+      "sha256": "8be4a73b6f616877fda678bd45a1356bca35c662b89b935a44431b66d2ef8bc0"
+    },
+    "publication/native-and-os.json": {
+      "bytes": 4566,
+      "sha256": "64c29510ec9d73d4e84a0a82f5cdfa1bf0de391c6c1f7b99597982a6d02a4711"
+    },
+    "publication/original-store-failure.json": {
+      "bytes": 86,
+      "sha256": "0b5fe0dc172dc9430b517ecfaec599b3ecc6570ba7d54aba9b1e33665884bae5"
+    },
+    "publication/registry.json": {
+      "bytes": 6133,
+      "sha256": "e80adad1b5ad6ac8f0e8972779c2f2cc8a286d3790779fa9b80f74cb3ebe9771"
+    },
+    "publication/store-name-reconciliation.json": {
+      "bytes": 772,
+      "sha256": "10cd99c99688b1453a329c57bd5a102ba075b1833acd7115890427499c661817"
+    },
+    "publication/stores.json": {
+      "bytes": 1897,
+      "sha256": "ae1ee9d1df588d3da36d2a79ceeafd4c1c6cf6a52002e26e918aefe7f16d2c00"
+    },
+    "qualification/semantic-binding.json": {
+      "bytes": 2339,
+      "sha256": "7f66e3538a31dbea0fe59e6619d92c2f26a1b084ee2066026f8e2bcbc30fcbf1"
+    },
+    "summary.json": {
+      "bytes": 11847,
+      "sha256": "874052ac04b632210148f992c2e4a14103af6efb143213efb849f228a417c9ac"
+    }
+  },
+  "sourceCommit": "07a36c699b9da74614b4fa7e5abfebef9e5f6ced"
+}

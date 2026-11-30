@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "stores": [
+    {
+      "commit": "80068694f882d44401d92ed04e9ae029e59ae5b8",
+      "files": {
+        "docker-compose.yml": "d44a371af24c00002e3b80af4a207ee83005086ad29c80ca69396fb9881f692b",
+        "umbrel-app.yml": "5c8bd5a8ea24cdac1ff6d2d445d9c177898ca6d805676947d086039bd541fe0a"
+      },
+      "localAIImage": "ghcr.io/willitmod/5tratmux-app:local-ai-0.1.11-umbrel@sha256:1d43ac1c696733f4d2eb3097b4c8ea501091be0489921ebf53a44fffe333314f",
+      "muxImage": "ghcr.io/willitmod/5tratmux-app:0.9.87-umbrel-dev@sha256:8c75c03c80174c67fd1eaedf5028b5ac521ffb60b550227a90322dbeee2064e4",
+      "otherRecipeFieldsPreserved": true,
+      "passed": true,
+      "previousHead": "1d677fc84c162ca1de6ca94802650c84ede4398b",
+      "repo": "WillItMod/5tratStore-dev",
+      "unrelatedFilesPreserved": true,
+      "url": "https://github.com/WillItMod/5tratStore-dev/commit/80068694f882d44401d92ed04e9ae029e59ae5b8",
+      "version": "0.9.87-dev"
+    },
+    {
+      "commit": "3e05eb57cbe1688c7660f690ac4afa0dce902611",
+      "files": {
+        "docker-compose.yml": "f9a93fcb41b58354b49dbdc1fe5437e77d050f2583713915d9f84d95ebee9e60",
+        "umbrel-app.yml": "e824f72638e7773906d9cc6b44edee4615107d74971a028266c98843956b77df"
+      },
+      "localAIImage": "ghcr.io/willitmod/5tratmux-app:local-ai-0.1.11-umbrel@sha256:1d43ac1c696733f4d2eb3097b4c8ea501091be0489921ebf53a44fffe333314f",
+      "muxImage": "ghcr.io/willitmod/5tratmux-app:0.9.87-umbrel@sha256:fff062362d914279dbbb209b2e9c74ac8e1b2f12066946038f15b83b9328c5a0",
+      "otherRecipeFieldsPreserved": true,
+      "passed": true,
+      "previousHead": "15ee42e8d0f81845dfd875d440ebe0ceabb0c82a",
+      "repo": "WillItMod/5tratStore-main",
+      "unrelatedFilesPreserved": true,
+      "url": "https://github.com/WillItMod/5tratStore-main/commit/3e05eb57cbe1688c7660f690ac4afa0dce902611",
+      "version": "0.9.87"
+    }
+  ]
+}
