@@ -2,7 +2,7 @@ manifestVersion: 1
 id: willitmod-dev-5tratsmack
 category: altcoin
 name: 5tratSmack
-version: "0.11.23"
+version: "0.11.24"
 tagline: Home-miner 5TRAT node, wallet, solo pool and atomic trade lab
 description: >-
   Install and synchronize a complete 5TRAT node, create or restore an encrypted
@@ -37,6 +37,8 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
+  Keeps named Smack workers active from recent accepted shares, including when Orbit telemetry is unavailable. Worker names remain visible without inventing hardware telemetry. Existing node, pool and trading images, wallets, mining settings, ports and stored data are retained.
+
   Fixes repeating update prompts by comparing the applied store package with the matching MAIN or DEV catalogue. Updates remain authenticated through 5tratumOS, while Umbrel uses its own app manager. The running version and catalogue agree. Existing ports, Claude layouts, node and pool images, wallets and stored data are retained.
 
   Display a neutral node-address placeholder when the endpoint cannot be inferred

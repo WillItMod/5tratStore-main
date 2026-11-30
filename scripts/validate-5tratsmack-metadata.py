@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 from pathlib import Path
 import re
-from smack_store_release import validate_files, PLATFORM
+from smack_store_release import validate_current_files as validate_files, PLATFORM
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -29,7 +29,7 @@ EXPECTED_NON_APP_IMAGE_LINES = (
 
 # Preserve the previous stable metadata floor before admitting its exact delta.
 STORE = validate_files()
-assert STORE['channel'] == 'MAIN' and STORE['previousVersion'] == EXPECTED_VERSION
+assert STORE['channel'] == 'MAIN' and STORE['historicalPreviousVersion'] == EXPECTED_VERSION
 assert EXPECTED_RUNTIME_VERSION == '0.11.21'
 assert EXPECTED_SOURCE_REVISION == 'f41e154a74afbd54f67545d0b95d18506a336fa1'
 assert EXPECTED_APP_REF == 'ghcr.io/willitmod/5tratsmack-app:0.11.22-hero.6fc6597c3aba@sha256:304566aaf4374398d10e53612f1b1ccce89344e6fcf4a51293006d9c8f2111e9'
