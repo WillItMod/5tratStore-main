@@ -161,6 +161,12 @@ def validate(root=ROOT, *, check_baseline=False):
             node_successor = importlib.util.module_from_spec(spec)
             spec.loader.exec_module(node_successor)
             protected = node_successor.historical_protected_paths(root, row['baselineCommit'], protected)
+        if (root / 'SMACK-WORKER-FLEET-2026-11-30.json').is_file():
+            import importlib.util
+            spec = importlib.util.spec_from_file_location('smack_worker_retention_predecessor', root / 'scripts/smack_store_release.py')
+            smack_successor = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(smack_successor)
+            protected = smack_successor.historical_protected_paths(root, row['baselineCommit'], protected)
         assert not git(root, 'diff', '--name-only', row['baselineCommit'], '--', *protected).strip(), 'Other application changed'
     return row
 

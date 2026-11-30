@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "version": "0.11.24",
+  "sourceRevision": "760a2c89f6b5e96fef36fc4cb8e19c2ebcbccd38",
+  "sourcePullRequest": "https://github.com/WillItMod/5tratSmack-private/pull/95",
+  "image": "ghcr.io/willitmod/5tratsmack-app:0.11.24",
+  "indexDigest": "sha256:683bdfe30ca109427f6f2d3d302fb23792118faf94aa6f021ba7e284eccd498d",
+  "builder": "fivetratmac",
+  "platforms": {
+    "amd64": {
+      "platform": "linux/amd64",
+      "indexDigest": "sha256:76b6bf0ac4845980d95f2a7a240eeda1cb841a8a6bd9e95366ffe54456aed004",
+      "runtimeManifestDigest": "sha256:64b731fec44f49819c213d4351f2e3389c0eb4a4b60d1686f6118a3bed3415de",
+      "configDigest": "sha256:2efebf5fb4569bf4b1f8aa305b75ffee65b8db30983ddab5a20841eb80130c63",
+      "ociBlobHashesAndSizesPassed": true,
+      "ociBlobCount": 12,
+      "savedRuntimeMatchesOci": true,
+      "layerInspectionPassed": true,
+      "provenancePassed": true,
+      "sbomPassed": true,
+      "sbomPackages": 107,
+      "runtimeSmoke": true,
+      "ociArchiveSha256": "sha256:cab396e59fb06c753ab39a76270eaf8ed259eb2524b3f40ee039772f9ec3bc75",
+      "dockerArchiveSha256": "sha256:c624b80017f1e23bfaa8dd64c672b909043d3c45c3815d9d0402a3590c55fb89",
+      "trustedBase": {
+        "image": "debian:bookworm-slim@sha256:3783cc01769c7b2b1b83a5c5ad96c815348e28ed7da68e2e3687004faa906251",
+        "diffId": "sha256:34467cc93912af891dfee8a3902adf9b4f355a9bca4eaa46f658d1181a21de0d",
+        "pythonFilesVerified": [
+          "usr/share/gcc/python/libstdcxx/__init__.py",
+          "usr/share/gcc/python/libstdcxx/v6/__init__.py",
+          "usr/share/gcc/python/libstdcxx/v6/printers.py",
+          "usr/share/gcc/python/libstdcxx/v6/xmethods.py",
+          "usr/share/gdb/auto-load/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30-gdb.py"
+        ]
+      },
+      "recipe": {
+        "reviewedRecipe": "app/Dockerfile.release",
+        "reviewedRecipeGitBlob": "d15004cba91b11b1beda77894371b99f02643dd8",
+        "reviewedRecipeSha256": "sha256:6cff90870e6c544671a1929e3b139f1c819f0df1d179bce5d84874eeb82890f1",
+        "buildRecipeSha256": "sha256:7534048b4fb19ed7fcc1653d932f294b696ce4a42a7a06bcb5b6dc6ec31bea1d",
+        "attestedRecipeBytesPassed": true,
+        "buildOnlyCacheTmpfs": true,
+        "onlyChange": "Mount /root/.cache as build-only tmpfs in final runtime apt RUN"
+      },
+      "publishedDigestPulled": true,
+      "publishedRuntimeSmoke": true
+    },
+    "arm64": {
+      "platform": "linux/arm64",
+      "indexDigest": "sha256:f15ac7c60006d6c52c3945207734f86baae1c4ea5dbf330c785e6e7b0540445d",
+      "runtimeManifestDigest": "sha256:a4046c4e1c215cfc560f93b11883ca82e090ab959ce4e506f221aba4fca028dd",
+      "configDigest": "sha256:9b2c4ddb86079e01ac5576bd6c90a371d0bcacfe85c1fd63fc1e928b7233587a",
+      "ociBlobHashesAndSizesPassed": true,
+      "ociBlobCount": 12,
+      "savedRuntimeMatchesOci": true,
+      "layerInspectionPassed": true,
+      "provenancePassed": true,
+      "sbomPassed": true,
+      "sbomPackages": 107,
+      "runtimeSmoke": true,
+      "ociArchiveSha256": "sha256:8207d931f42e6e7c827ea22177030254f67502cbfa876c9297152f7d7e5c67c5",
+      "dockerArchiveSha256": "sha256:65e699a62340335e878d8ffe9b44523d511d8714454305b496453ac332284e99",
+      "trustedBase": {
+        "image": "debian:bookworm-slim@sha256:3783cc01769c7b2b1b83a5c5ad96c815348e28ed7da68e2e3687004faa906251",
+        "diffId": "sha256:055ab12bd547e17a0630037f06a186cf405e3f61bb03a614562ca8f5ab52a8be",
+        "pythonFilesVerified": [
+          "usr/share/gcc/python/libstdcxx/__init__.py",
+          "usr/share/gcc/python/libstdcxx/v6/__init__.py",
+          "usr/share/gcc/python/libstdcxx/v6/printers.py",
+          "usr/share/gcc/python/libstdcxx/v6/xmethods.py",
+          "usr/share/gdb/auto-load/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.30-gdb.py"
+        ]
+      },
+      "recipe": {
+        "reviewedRecipe": "app/Dockerfile.release",
+        "reviewedRecipeGitBlob": "d15004cba91b11b1beda77894371b99f02643dd8",
+        "reviewedRecipeSha256": "sha256:6cff90870e6c544671a1929e3b139f1c819f0df1d179bce5d84874eeb82890f1",
+        "buildRecipeSha256": "sha256:6cff90870e6c544671a1929e3b139f1c819f0df1d179bce5d84874eeb82890f1",
+        "attestedRecipeBytesPassed": true,
+        "buildOnlyCacheTmpfs": false,
+        "onlyChange": "Exact reviewed recipe"
+      },
+      "publishedDigestPulled": true,
+      "publishedRuntimeSmoke": true
+    }
+  },
+  "anonymousRegistryReadPassed": true,
+  "publishedIndexMatchesVerifiedRuntimeManifests": true,
+  "publishedProvenanceVerified": true,
+  "publishedSbomsVerified": true,
+  "recipeIsolation": {
+    "sourceRevision": "760a2c89f6b5e96fef36fc4cb8e19c2ebcbccd38",
+    "reviewedRecipe": "app/Dockerfile.release",
+    "reviewedRecipeSHA256": "6cff90870e6c544671a1929e3b139f1c819f0df1d179bce5d84874eeb82890f1",
+    "buildRecipeSHA256": "7534048b4fb19ed7fcc1653d932f294b696ce4a42a7a06bcb5b6dc6ec31bea1d",
+    "onlyChange": "Mount /root/.cache as build-only tmpfs in final apt-get RUN to prevent Rosetta cache entering runtime layers"
+  }
+}
