@@ -1,0 +1,187 @@
+{
+  "blobs": [
+    {
+      "anonymousVerified": true,
+      "bytes": 4372,
+      "digest": "sha256:e980bff8fa019f56813aa7667a57047b06850e1914372a6ce69f147ac3e4d810"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 30925100,
+      "digest": "sha256:240bdbbce9597216ea1802ad15bf9d88be22c23a50a7391e13bb733562530d59"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 95,
+      "digest": "sha256:f13078cac43a9c094abb9204d57ffbcad6dff22c8af920b161d37aef2d6db7ba"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 19105446,
+      "digest": "sha256:bf5e48e2e6647ef8975740797436ab2a16f391e0247c9c1d868269eb34156606"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 17189771,
+      "digest": "sha256:208b962c8a5e28fa6231711b043380729da19f8fcd47c5e9f24e32e189b8fe4e"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 14697938,
+      "digest": "sha256:96bd2b35a9e0eba8c4dccd7c0495385d30d9953b144d2d2ab72a0191caf070fd"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 9202195,
+      "digest": "sha256:5980ccb936928517f551e4411a8f026d12788ed2d7b416e96db36fe99987406e"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 4360,
+      "digest": "sha256:7ef31585a2797e5b3cbcb4ba836be8372931ed3ab2b5c12411de0407c4d8f3e6"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 4433,
+      "digest": "sha256:c588c90470bd2cc169cb62fe37231c87066e04f8023ea00d5bf90c599129b7bc"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 28137179,
+      "digest": "sha256:c75f989a229d12b2d2613a5997de9ff3546f664c22da9248720033a2410220f6"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 93,
+      "digest": "sha256:f3dac7c91123579a89c32b2cae7ab1cb10dfacb9efa38793d5bcc3ad9a9cf3ac"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 18331160,
+      "digest": "sha256:28ec63eede8c3f1a09b75865daf3df03a593ed20b7ce0f457de710052303113c"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 16514990,
+      "digest": "sha256:48327d5b8ae78b2c9e07f7c9e662cf762e8eb7e10ea99c7a297468e0d0dd0aa1"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 14274318,
+      "digest": "sha256:f45b2321a8857769601bc050486c90b53c78452b95d4b2a5687d5cbae33e1a29"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 7787401,
+      "digest": "sha256:1f18ca6951656365af584bde61cb21172980e084ad1a446389afcccd9b7649d7"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 4418,
+      "digest": "sha256:763fa9d3ebbe2400e97643af1153dcbb844c196a5f04e128e17543e7e5f4fca7"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 4325,
+      "digest": "sha256:1876e73dd8af2d63286d0e3588b245a09e1ae8ab930ee1aa4c78b11d8d5610b3"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 30943800,
+      "digest": "sha256:67b35e2311e8dc96d6fade11626d5bd42078bdea2000a646afdec66619a428ad"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 3933408,
+      "digest": "sha256:4c14ddd5fba9f9cdd56f1c58b52e115f3af8188556af093a9e762340710cbf41"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 773272,
+      "digest": "sha256:ca0dfd2b589ea895517217716746b8f5257c312018e8838e33d86cd2427e4893"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 7044955,
+      "digest": "sha256:554efad126cb7366e138dda25c9490442209a976b282ce6b3b1fd69a113eb96c"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 14356469,
+      "digest": "sha256:c91def650b69e3b0cf6eefa44b64b197fc45189729743149d2a153e0ab18b609"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 3295,
+      "digest": "sha256:3ad75ade1c90452ac6aaa25ce2e4237a02007350c3eff675e5b33db5cab39826"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 21404712,
+      "digest": "sha256:e300e215c49525c99fb7da5dbca3108650e3d57b44b394f95eb9604ba4670866"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 4473,
+      "digest": "sha256:013b202ab399cb11157c88a4c9bdcebfe2f07b3c1653e16d0000bb3f38f79e4a"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 3314130,
+      "digest": "sha256:e0f769397db8a8e1757a59959c6ca8cee4d97cbf2a0342b972ec33d21bed3cef"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 586246,
+      "digest": "sha256:a20983dc3cd7973fbe79b7ea702265406f7704de442bbaac932eb06f585b5aa6"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 6742897,
+      "digest": "sha256:0f014ea45ef0d2ad1fc68df7a03d309e07debbf957a50e713324ccbd216fcc15"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 12617513,
+      "digest": "sha256:ee08ce20251e9a65fa3259a998bb7ada026dd4e5ee1cfb97ae767668b0957efa"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 2511,
+      "digest": "sha256:a9671a139bf51726bb959ca045957b190d4df01a65817b0dfe9c0482f9baf422"
+    },
+    {
+      "anonymousVerified": true,
+      "bytes": 19356577,
+      "digest": "sha256:9bf0485c74056214ac6845e56cee046d9eb49b6a08cb0f46f2b5e867639fcf25"
+    }
+  ],
+  "channelPromotion": false,
+  "images": {
+    "0.9.87-umbrel": {
+      "anonymousVerified": true,
+      "digest": "sha256:fff062362d914279dbbb209b2e9c74ac8e1b2f12066946038f15b83b9328c5a0",
+      "platforms": {
+        "amd64": "sha256:62e214e36801bde8297fa89cfe3ab3e330ec9a05a173959436bc88ee6d8d3638",
+        "arm64": "sha256:73dd1c1743219258d4257404533ae905d679288405d10ab1948430d6d4ee8d94"
+      }
+    },
+    "0.9.87-umbrel-dev": {
+      "anonymousVerified": true,
+      "digest": "sha256:8c75c03c80174c67fd1eaedf5028b5ac521ffb60b550227a90322dbeee2064e4",
+      "platforms": {
+        "amd64": "sha256:8b533bbcf854d0fb05606135891994de636e80fc2ee3f59ef0635a9aea35acb7",
+        "arm64": "sha256:c500c540a6133b9d958869b311a2af20874892187fe7ed6d89962c124cf41688"
+      }
+    },
+    "local-ai-0.1.11-umbrel": {
+      "anonymousVerified": true,
+      "digest": "sha256:1d43ac1c696733f4d2eb3097b4c8ea501091be0489921ebf53a44fffe333314f",
+      "platforms": {
+        "amd64": "sha256:33fd976093e46271757c52f2cbe6fd5097c0a1141cf384fe4e2851d881450a8e",
+        "arm64": "sha256:e67e095d87b6c87020785ab63c82ca0e0f451aa7a537ff11ebb02e12bfdc5d96"
+      }
+    }
+  },
+  "passed": true
+}

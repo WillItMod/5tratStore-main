@@ -1,0 +1,95 @@
+{
+  "architecture": "arm64",
+  "archiveSha256": "82e9885e092d8e4e25632896f1cc966da3ba95960ffc9a23f8dc3099d09bff56",
+  "configurationSha256": "sha256:013b202ab399cb11157c88a4c9bdcebfe2f07b3c1653e16d0000bb3f38f79e4a",
+  "executables": {
+    "opt/5tratmux-local-ai/bin/llama-server": "e7a1fe417870f5bdbc826376ef1afae3986c8bb4de3dd3dce71e2ac4e2bf337b",
+    "opt/5tratmux-local-ai/bin/local-ai-service": "906fe2839875305addeabc0e5799823a92557c38d28a7e38444dd79a8385fe63",
+    "usr/local/bin/local-ai-supervisor": "13a59d4e14676c69efe9d13d4f73ad13bf125ed3c286571e9b96e3389f81c0b3"
+  },
+  "expectedFilesRehashed": 3,
+  "finalSourceRestageRequired": false,
+  "imageId": "sha256:8de95b3bef24b08fe9c7658b464404204cb7619b1c947dce858eb5032c4ea7ec",
+  "layersVerifiedAgainstRootfs": [
+    {
+      "archiveBlobSha256": "c75f989a229d12b2d2613a5997de9ff3546f664c22da9248720033a2410220f6",
+      "regularFiles": 3262,
+      "uncompressedSha256": "dca69811453d69d10b6c0345a5c49147162abe20a2f77802d66efc60667949ea"
+    },
+    {
+      "archiveBlobSha256": "e0f769397db8a8e1757a59959c6ca8cee4d97cbf2a0342b972ec33d21bed3cef",
+      "regularFiles": 213,
+      "uncompressedSha256": "5292a29d044bcc5b63626b90578e7a22bc986bcab0cdfd5d9e98f063a200baad"
+    },
+    {
+      "archiveBlobSha256": "a20983dc3cd7973fbe79b7ea702265406f7704de442bbaac932eb06f585b5aa6",
+      "regularFiles": 160,
+      "uncompressedSha256": "d14fdea56bdaeab4bb484f57780fdfd6c999f4eb9df7eb1cfbcac9e36e4ab7e6"
+    },
+    {
+      "archiveBlobSha256": "0f014ea45ef0d2ad1fc68df7a03d309e07debbf957a50e713324ccbd216fcc15",
+      "regularFiles": 1,
+      "uncompressedSha256": "bd38491531926be69e9d9e6fc969ef780e73bc0a9e6359c50498247c7f027986"
+    },
+    {
+      "archiveBlobSha256": "ee08ce20251e9a65fa3259a998bb7ada026dd4e5ee1cfb97ae767668b0957efa",
+      "regularFiles": 8,
+      "uncompressedSha256": "61d8a9384b763de657cbe7ec24fb5bb755d0948ff164d272aa04e91dcba1e159"
+    },
+    {
+      "archiveBlobSha256": "a9671a139bf51726bb959ca045957b190d4df01a65817b0dfe9c0482f9baf422",
+      "regularFiles": 1,
+      "uncompressedSha256": "9ddae09ccc173992b7983e742e0b9468b14e1f2983ef4f584a1ea075e29b11f9"
+    },
+    {
+      "archiveBlobSha256": "9bf0485c74056214ac6845e56cee046d9eb49b6a08cb0f46f2b5e867639fcf25",
+      "regularFiles": 3,
+      "uncompressedSha256": "00a8e17efa929facd1207f4b92f81fcbceb3a12505d8ce304b7da2bbca1f7691"
+    }
+  ],
+  "ociDescriptorGraphVerified": [
+    "sha256:8de95b3bef24b08fe9c7658b464404204cb7619b1c947dce858eb5032c4ea7ec",
+    "sha256:fd77fb1ad89a0d7da9f51f6bb4acc8fe3dc2af3d249d06a9fe18812eca3aa000",
+    "sha256:013b202ab399cb11157c88a4c9bdcebfe2f07b3c1653e16d0000bb3f38f79e4a",
+    "sha256:c75f989a229d12b2d2613a5997de9ff3546f664c22da9248720033a2410220f6",
+    "sha256:e0f769397db8a8e1757a59959c6ca8cee4d97cbf2a0342b972ec33d21bed3cef",
+    "sha256:a20983dc3cd7973fbe79b7ea702265406f7704de442bbaac932eb06f585b5aa6",
+    "sha256:0f014ea45ef0d2ad1fc68df7a03d309e07debbf957a50e713324ccbd216fcc15",
+    "sha256:ee08ce20251e9a65fa3259a998bb7ada026dd4e5ee1cfb97ae767668b0957efa",
+    "sha256:a9671a139bf51726bb959ca045957b190d4df01a65817b0dfe9c0482f9baf422",
+    "sha256:9bf0485c74056214ac6845e56cee046d9eb49b6a08cb0f46f2b5e867639fcf25",
+    "sha256:8a934eb5cd06f3a499a46c7871e677f956ff5f6518ad793e96b0e26a809cc3cd",
+    "sha256:2a239ca47c3afe8bff1d9633b08746cd9daea0c39b63a00249b9afd7fae98dd2",
+    "sha256:b33214f036238f9891de6169ce81f81ffc7498821210f68b9371a9ba835dd1c7"
+  ],
+  "privateSourceWeightsKeysAbsent": true,
+  "prototypeOnly": false,
+  "publicDebianPythonExactHashAndPackageVerified": [
+    {
+      "md5": "68b329da9893e34099c7d8ad5cb9c940",
+      "path": "usr/share/gcc/python/libstdcxx/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "md5": "9b4aa298a5559f01a31b4252b2ca34c7",
+      "path": "usr/share/gcc/python/libstdcxx/v6/__init__.py",
+      "sha256": "f904daea3a5c91d7b336377a93a85eaa0060842810230704f4c0b702b4154c6a"
+    },
+    {
+      "md5": "51dc070f3c393db97de3424daef0400e",
+      "path": "usr/share/gcc/python/libstdcxx/v6/printers.py",
+      "sha256": "a11707c4086bfff865bb6533fe4a64729cea151955d692f4b7c71d050d09013b"
+    },
+    {
+      "md5": "715a28ac117c1e22d8fa5710c31fb527",
+      "path": "usr/share/gcc/python/libstdcxx/v6/xmethods.py",
+      "sha256": "ca0a5c9a7f946784e1bc97407fce251f481bfbbd9813a85d628ad602af4b3847"
+    },
+    {
+      "md5": "1aca70d426c1fc1b543bcca9426aa78e",
+      "path": "usr/share/gdb/auto-load/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.30-gdb.py",
+      "sha256": "0759a8654f71c7b72ada1bf863ceeb7f23c794ef716c27196a2aec490cfce242"
+    }
+  ],
+  "targetDeploymentAcceptanceStillRequired": true
+}
