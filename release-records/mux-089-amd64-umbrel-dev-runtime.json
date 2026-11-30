@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "kind": "mux-0.9.89-isolated-runtime-smoke",
+  "result": "PASS",
+  "sourceRevision": "a4863974db690a78cfc405a489d5481155944a92",
+  "sourceTree": "0bf8e6cb3bbc6acd9197a3e45df9c045a8121973",
+  "imageRef": "5tratmux-umbrel:0.9.89-dev-amd64",
+  "version": "0.9.89-dev",
+  "channel": "DEV",
+  "architecture": "amd64",
+  "umbrel": true,
+  "dockerContext": "colima-fivetrat-build",
+  "imageID": "sha256:45367a13cb8bdd9cece5e7177f63663fb9c29348edf07c1b5bc9f5f1c53646cf",
+  "imageDescriptor": {
+    "mediaType": "application/vnd.oci.image.index.v1+json",
+    "digest": "sha256:45367a13cb8bdd9cece5e7177f63663fb9c29348edf07c1b5bc9f5f1c53646cf",
+    "size": 857,
+    "annotations": {
+      "io.containerd.image.name": "docker.io/library/5tratmux-umbrel:0.9.89-dev-amd64",
+      "org.opencontainers.image.created": "2026-11-30T17:36:01Z",
+      "org.opencontainers.image.ref.name": "0.9.89-dev-amd64"
+    }
+  },
+  "execution": {
+    "hostArchitecture": "aarch64",
+    "targetArchitecture": "amd64",
+    "mode": "amd64-via-rosetta-on-arm64",
+    "nativeTargetExecution": false,
+    "rosettaRegistrationVerified": true
+  },
+  "binding": {
+    "format": "oci-layout",
+    "archiveSHA256": "669333a522d96757934c868be9f920dfd752ddc12834e5bd892acf6ee5fcd17a",
+    "archiveBytes": 89189888,
+    "configDigest": "sha256:73a3f59cfd9b7c0eea743a7a104ece11f3b4d6c89d94d21f65e988a48eb1596e",
+    "runtimeManifestDigest": "sha256:12e3114604b80ad0a8d96e4edda128eee3ce6710882eb1e040460647cf06b2d0",
+    "ociRootDigests": [
+      "sha256:45367a13cb8bdd9cece5e7177f63663fb9c29348edf07c1b5bc9f5f1c53646cf"
+    ],
+    "runtimeConfig": {
+      "User": "1000:1000",
+      "ExposedPorts": {
+        "21222/tcp": {},
+        "7331/tcp": {}
+      },
+      "Env": [
+        "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "APP_VERSION=0.9.89-dev",
+        "APP_CHANNEL=DEV",
+        "APP_HOST=0.0.0.0",
+        "APP_PORT=21222",
+        "STATIC_DIR=/app/static",
+        "STATE_DIR=/data/state",
+        "FIVETRATUM_NATIVE_POOL_STREAMS=1",
+        "MUX_PLATFORM=umbrel"
+      ],
+      "Entrypoint": [
+        "/app/5tratmux"
+      ],
+      "WorkingDir": "/app",
+      "Labels": {
+        "com.5tratmux.platform": "umbrel",
+        "com.5tratumos.channel": "DEV",
+        "com.5tratumos.closed-source-runtime": "true",
+        "org.opencontainers.image.description": "Native 5tratumOS hash router",
+        "org.opencontainers.image.revision": "a4863974db690a78cfc405a489d5481155944a92",
+        "org.opencontainers.image.source": "https://github.com/WillItMod/5tratMux_Build",
+        "org.opencontainers.image.title": "5tratMux",
+        "org.opencontainers.image.version": "0.9.89-dev"
+      }
+    },
+    "orderedRootfsDiffIDs": [
+      "sha256:606229031e76a82c486df00d2565c45a89bb848a4df0fb315d9c4c47b3682530",
+      "sha256:77b67c30e13fcf9937f0e92f261a58529319d8e69986f54c7240127a701f34a6",
+      "sha256:7cf67c5e8b75ad103cc95480393ac1495a91029330ddba40b6c98589fea3dde0",
+      "sha256:8656ebabc52c4520239a3a643870088def8932a29e4db73c34f442b2f564068c",
+      "sha256:5dcb3f72cf6326729dd4fcecd19aa59378b42a20b58bb55075a28e9a35e09a3d",
+      "sha256:b53246e141b3b2de4d2bd56f8be4a9c8cc1ed110c04c6ec1f2c7c3b7125e2d65"
+    ],
+    "staticHashes": {
+      "5tratmux.png": "3eef68f8307de4df7a43386b2dbc3cdaa2b9e97423c93945c18e6be3256ad9e8",
+      "app.css": "41dbfd8aeb3429cace6957782977f93d4a9bd28a42cc2ca536e5315f68f2eede",
+      "app.js": "e206d61c3116aa3c7f0d08b02e9deea635086a31b10102fe24d45a83011c6eac",
+      "auth.js": "884e3d506d9b4a5f6f1ccaf07968b3c33010012d3b39120c0bcb22117827a557",
+      "block-candidates.js": "c26562b603c3d646211a464fe6ae038cb55f96f564346da7fdc96b6ed336bc6a",
+      "index.html": "6a658c514834c17f374d515a3655f543030dcb4e6d27174788072c22fb9faa0a",
+      "local-ai.mjs": "5fd6704859d553f2b13c20083235dc672a14ce2029f8ca1f466cfb5ee9cfc47a",
+      "network-dns.mjs": "a4c3bd47291b047a310f6c9a3bf087a35f7c8c9e8df1faccefe355946c194ec8",
+      "standalone-ui.js": "4ee4f03fdaf58941697196948ab2ddee54591936e60f077efcf056052d37af44"
+    },
+    "protectedExecutableSHA256": "4c469f35f2f8db742cb1172165ebc45065a5690a0e1ea4de0638da61abf92aa6",
+    "providedArchive": true,
+    "archivePath": "/Users/johnny/Documents/AI LLM/mux-support-fix-20261130/dist/release-0.9.89-final/amd64-umbrel-dev.oci.tar",
+    "inspectedCompleteRuntimeConfigEqualsArchive": true,
+    "inspectedOrderedRootfsEqualsArchive": true,
+    "imageUnchangedDuringSmoke": true,
+    "metadata": {
+      "path": "/Users/johnny/Documents/AI LLM/mux-support-fix-20261130/dist/release-0.9.89-final/amd64-umbrel-dev-build.json",
+      "sha256": "982819f54546228b51db4fc16e529db51deac2fe1af71d4c74f5f344a2baba64",
+      "kind": "buildx-build-metadata"
+    }
+  },
+  "checks": {
+    "health": {
+      "status": 200,
+      "ok": true,
+      "version": "0.9.89-dev",
+      "channel": "DEV"
+    },
+    "operatorAuthentication": {
+      "unauthenticatedStatus": 401,
+      "generatedPasswordLoginStatus": 200,
+      "authenticatedPlatformStatus": 200,
+      "standalone": true,
+      "localAiLicenceRequired": false,
+      "paidRoutingLicenceRequired": true
+    },
+    "status": {
+      "httpStatus": 200,
+      "name": "5tratMux",
+      "version": "0.9.89-dev",
+      "channel": "DEV"
+    },
+    "staticAssets": {
+      "index.html": {
+        "status": 200,
+        "contentType": "text/html",
+        "sha256": "6a658c514834c17f374d515a3655f543030dcb4e6d27174788072c22fb9faa0a",
+        "equalsBoundArchive": true
+      },
+      "app.js": {
+        "status": 200,
+        "contentType": "application/javascript",
+        "sha256": "e206d61c3116aa3c7f0d08b02e9deea635086a31b10102fe24d45a83011c6eac",
+        "equalsBoundArchive": true
+      },
+      "app.css": {
+        "status": 200,
+        "contentType": "text/css",
+        "sha256": "41dbfd8aeb3429cace6957782977f93d4a9bd28a42cc2ca536e5315f68f2eede",
+        "equalsBoundArchive": true
+      },
+      "network-dns.mjs": {
+        "status": 200,
+        "contentType": "application/javascript",
+        "sha256": "a4c3bd47291b047a310f6c9a3bf087a35f7c8c9e8df1faccefe355946c194ec8",
+        "equalsBoundArchive": true
+      },
+      "auth.js": {
+        "status": 200,
+        "contentType": "application/javascript",
+        "sha256": "884e3d506d9b4a5f6f1ccaf07968b3c33010012d3b39120c0bcb22117827a557",
+        "equalsBoundArchive": true
+      },
+      "standalone-ui.js": {
+        "status": 200,
+        "contentType": "application/javascript",
+        "sha256": "4ee4f03fdaf58941697196948ab2ddee54591936e60f077efcf056052d37af44",
+        "equalsBoundArchive": true
+      },
+      "local-ai.mjs": {
+        "status": 200,
+        "contentType": "application/javascript",
+        "sha256": "5fd6704859d553f2b13c20083235dc672a14ce2029f8ca1f466cfb5ee9cfc47a",
+        "equalsBoundArchive": true
+      },
+      "block-candidates.js": {
+        "status": 200,
+        "contentType": "application/javascript",
+        "sha256": "c26562b603c3d646211a464fe6ae038cb55f96f564346da7fdc96b6ed336bc6a",
+        "equalsBoundArchive": true
+      },
+      "5tratmux.png": {
+        "status": 200,
+        "contentType": "image/png",
+        "sha256": "3eef68f8307de4df7a43386b2dbc3cdaa2b9e97423c93945c18e6be3256ad9e8",
+        "equalsBoundArchive": true
+      }
+    }
+  },
+  "isolation": {
+    "network": "none",
+    "publishedPorts": [],
+    "hostBindMounts": [],
+    "readOnlyRootfs": true,
+    "capDrop": [
+      "ALL"
+    ],
+    "noNewPrivileges": true,
+    "temporaryStateOnly": true,
+    "temporaryStateOwner": "1000:1000",
+    "ownedContainerRemoved": true,
+    "otherContainersModified": false
+  },
+  "limitations": {
+    "scope": "version-health-static-and-platform-auth-only",
+    "physicalMinerActions": 0,
+    "modelInferenceInvocations": 0,
+    "modelStartedOrDownloaded": false,
+    "companionStarted": false,
+    "productionTargetsTouched": false,
+    "nativeAMD64QualificationClaimed": false,
+    "liveInstallationAcceptanceClaimed": false,
+    "publicationPerformed": false
+  }
+}

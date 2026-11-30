@@ -8,7 +8,7 @@
       }
     },
     "server": {
-      "image": "ghcr.io/willitmod/5tratmux-app:0.9.87-umbrel@sha256:fff062362d914279dbbb209b2e9c74ac8e1b2f12066946038f15b83b9328c5a0",
+      "image": "ghcr.io/willitmod/5tratmux-app:0.9.89-umbrel@sha256:f0838e56832a4232baf5bc02d993becb58d64053cf2e334037fe13b4261c99ba",
       "user": "1000:1000",
       "init": true,
       "restart": "unless-stopped",
@@ -44,7 +44,7 @@
         "MUX_AUTH_TRUSTED_PROXIES": "${GATEWAY_IP}",
         "MUX_HTTP_STRICT_HOST": "1",
         "MUX_HTTP_ALLOWED_HOSTS": "${DEVICE_DOMAIN_NAME},${DEVICE_HOSTNAME},localhost",
-        "APP_VERSION": "0.9.87",
+        "APP_VERSION": "0.9.89",
         "APP_CHANNEL": "MAIN",
         "LOCAL_AI_SUPERVISOR_SOCKET": "/run/5tratmux-local-ai/control.sock"
       }

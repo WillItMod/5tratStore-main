@@ -1,0 +1,20 @@
+{
+  "sourceRevision": "a4863974db690a78cfc405a489d5481155944a92",
+  "tag": "ghcr.io/willitmod/5tratmux-app:0.9.89-umbrel",
+  "publishedIndex": true,
+  "indexDigest": "sha256:f0838e56832a4232baf5bc02d993becb58d64053cf2e334037fe13b4261c99ba",
+  "platforms": {
+    "amd64": {
+      "candidate": "ghcr.io/willitmod/5tratmux-app:0.9.89-umbrel-rc.a4863974db69-amd64",
+      "rootDigest": "sha256:d374481ea2c6aacaac7f60129dd48590425f7fa24d6e512251818e197b5f71b3",
+      "manifestDigest": "sha256:4f7695d791902d859e4c702dd32e29f5c7179030d80df8bcc87b327cc7d725e4",
+      "configDigest": "sha256:427cd371f82ae3216ae2b78d530fada0aa7cad40adedee9876b25eb5abac5e1e"
+    },
+    "arm64": {
+      "candidate": "ghcr.io/willitmod/5tratmux-app:0.9.89-umbrel-rc.a4863974db69-arm64",
+      "rootDigest": "sha256:4582fa23e4527f783eae921fb5bbee518e4b370bde5e82f46d28b6b8654729a8",
+      "manifestDigest": "sha256:2dca7bd185802c2faf2f4e95449ed98a07bf27773acf5168cf795db11b90016d",
+      "configDigest": "sha256:42e0c196dde8119113e87e6638ce52454c12f1946500145060468765cfa826a0"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "buildx.build.provenance": {
+    "builder": {
+      "id": ""
+    },
+    "buildType": "https://mobyproject.org/buildkit@v1",
+    "materials": [
+      {
+        "uri": "pkg:docker/docker/buildkit-syft-scanner@stable-1?platform=linux%2Farm64",
+        "digest": {
+          "sha256": "873a7458c3c8ac8e32c7b796c10e1600b07b963d2aa000a72a2d97aaaa2d6315"
+        }
+      },
+      {
+        "uri": "pkg:docker/ghcr.io/willitmod/5tratmux-app?digest=sha256:f1db93271efe324c8c42bd758253935c79ed129b0b179683735602b75827a1af\u0026platform=linux%2Famd64",
+        "digest": {
+          "sha256": "f1db93271efe324c8c42bd758253935c79ed129b0b179683735602b75827a1af"
+        }
+      }
+    ],
+    "invocation": {
+      "configSource": {
+        "entryPoint": "Dockerfile.umbrel"
+      },
+      "parameters": {
+        "frontend": "dockerfile.v0",
+        "args": {
+          "build-arg:APP_CHANNEL": "MAIN",
+          "build-arg:APP_VERSION": "0.9.89",
+          "build-arg:BASE_IMAGE": "ghcr.io/willitmod/5tratmux-app@sha256:f1db93271efe324c8c42bd758253935c79ed129b0b179683735602b75827a1af"
+        },
+        "locals": [
+          {
+            "name": "context"
+          },
+          {
+            "name": "dockerfile"
+          }
+        ],
+        "root": {
+          "configSource": {
+            "path": "Dockerfile.umbrel"
+          },
+          "request": {
+            "args": {
+              "build-arg:APP_CHANNEL": "MAIN",
+              "build-arg:APP_VERSION": "0.9.89",
+              "build-arg:BASE_IMAGE": "ghcr.io/willitmod/5tratmux-app@sha256:f1db93271efe324c8c42bd758253935c79ed129b0b179683735602b75827a1af",
+              "vcs:localdir:context": ".",
+              "vcs:localdir:dockerfile": "dist/release-0.9.89-final",
+              "vcs:revision": "a4863974db690a78cfc405a489d5481155944a92",
+              "vcs:source": "https://github.com/WillItMod/5tratMux_Build.git"
+            }
+          }
+        },
+        "compatibilityVersion": 30
+      },
+      "environment": {
+        "dockerfileVersion": "1.29.0",
+        "platform": "linux/arm64",
+        "targetPlatform": "linux/amd64"
+      }
+    }
+  },
+  "buildx.build.ref": "fivetratmac/fivetratmac0/12x6g8geohdov7branz7x8ii2",
+  "containerimage.descriptor": {
+    "mediaType": "application/vnd.oci.image.index.v1+json",
+    "digest": "sha256:d374481ea2c6aacaac7f60129dd48590425f7fa24d6e512251818e197b5f71b3",
+    "size": 857,
+    "annotations": {
+      "org.opencontainers.image.created": "2026-11-30T17:36:08Z"
+    }
+  },
+  "containerimage.digest": "sha256:d374481ea2c6aacaac7f60129dd48590425f7fa24d6e512251818e197b5f71b3",
+  "image.name": "docker.io/library/5tratmux-umbrel:0.9.89-amd64"
+}

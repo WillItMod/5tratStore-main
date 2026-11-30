@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "result": "PASS",
+  "kind": "mux-0.9.89-protected-archive-oci-binding",
+  "sourceRevision": "a4863974db690a78cfc405a489d5481155944a92",
+  "sourceTree": "0bf8e6cb3bbc6acd9197a3e45df9c045a8121973",
+  "architecture": "arm64",
+  "version": "0.9.89-dev",
+  "umbrel": true,
+  "buildInputs": {
+    "sourceRevision": "a4863974db690a78cfc405a489d5481155944a92",
+    "sourceTree": "0bf8e6cb3bbc6acd9197a3e45df9c045a8121973",
+    "reviewedRecipeSha256": "ad4e105871f1e8cac380fed1a1815b3709ae37d11688ddcecfaadfa409cd0642",
+    "buildRecipeSha256": "8a44f8be5a134ba5d22fe137675215aa5bd7b590d28ee4d7be944059686d03cf",
+    "onlyRecipeChange": "Build-only tmpfs at /root/.cache in final apt-get RUN; no runtime/source changes",
+    "builder": "fivetratmac",
+    "dockerContext": "colima-fivetrat-build"
+  },
+  "oci": {
+    "path": "/Users/johnny/Documents/AI LLM/mux-support-fix-20261130/dist/release-0.9.89-final/arm64-umbrel-dev.oci.tar",
+    "archiveSHA256": "64b9f5963c5d241e2c205e4990275e434fc68ac6c45c61d841f5f16abd453f2c",
+    "root": {
+      "mediaType": "application/vnd.oci.image.index.v1+json",
+      "digest": "sha256:fb080cc5dd78604fea8bf95125a6dd7777261fc7c7eda9390e6b8cb14c04fa8f",
+      "size": 857,
+      "annotations": {
+        "io.containerd.image.name": "docker.io/library/5tratmux-umbrel:0.9.89-dev-arm64",
+        "org.opencontainers.image.created": "2026-11-30T17:36:01Z",
+        "org.opencontainers.image.ref.name": "0.9.89-dev-arm64"
+      }
+    },
+    "runtimeManifest": {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:af181e0a21c0e1e645b0401a84146dcabccc729ca88748c8462b5db26df9d11c",
+      "size": 1440,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux"
+      }
+    },
+    "config": {
+      "mediaType": "application/vnd.oci.image.config.v1+json",
+      "digest": "sha256:51729a3c412e40ce96bf5aecdf377ac6018511fa9c1bf28f24098a133bd6438f",
+      "size": 4498
+    },
+    "allBlobDigestsAndSizesVerified": true,
+    "allBlobsReachable": true,
+    "blobCount": 13,
+    "exactlyOneRuntimePlatform": true
+  },
+  "savedArchive": {
+    "path": "/Users/johnny/Documents/AI LLM/mux-support-fix-20261130/dist/release-0.9.89-final/umbrel/0.9.89-dev/5tratmux-umbrel-0.9.89-dev-arm64.oci.tar.gz",
+    "sha256": "c27b839e36f107a7838271ed9aa82c63699951b04d38f28a2c272af37dddf122",
+    "bytes": 85018030,
+    "configDigestEqualsOCI": true
+  },
+  "provenance": {
+    "predicateType": "https://slsa.dev/provenance/v1",
+    "subjectRuntimeDigest": "sha256:af181e0a21c0e1e645b0401a84146dcabccc729ca88748c8462b5db26df9d11c",
+    "sourceRevision": "a4863974db690a78cfc405a489d5481155944a92",
+    "sourceRepository": "https://github.com/WillItMod/5tratMux_Build.git",
+    "embeddedRecipeSHA256": "3df56dc0f27bcaa06de084b30e0bb9604174fd7a6c1db162a5cf3a856fca4def",
+    "maximumBuildGraphPresent": true,
+    "immutableBaseImage": "ghcr.io/willitmod/5tratmux-app@sha256:cbddfe76a21d711ebbaccb93a56fdc9f13e35a49ed2a8acbb7cc624091c6db4c",
+    "blobDigest": "sha256:a51d7fac7d00c35902390ed1b4fe00b8788ffe33725a416f8d01b9bff3b67e86"
+  },
+  "sbom": {
+    "blobDigest": "sha256:ed13925ef43f7b91329f353a135294fcf0f31db58c47ec15aca3e82e94822502",
+    "subjectRuntimeDigest": "sha256:af181e0a21c0e1e645b0401a84146dcabccc729ca88748c8462b5db26df9d11c",
+    "spdxVersion": "SPDX-2.3",
+    "packages": 113
+  },
+  "protection": {
+    "result": "PASS",
+    "version": "0.9.89-dev",
+    "configDigest": "sha256:51729a3c412e40ce96bf5aecdf377ac6018511fa9c1bf28f24098a133bd6438f",
+    "protectedExecutableSHA256": "cc3b4d05284827a5af64934e3fb9090057e8a49f71eb7aaafb7d190bdd347162",
+    "runtimeConfig": {
+      "User": "1000:1000",
+      "ExposedPorts": {
+        "21222/tcp": {},
+        "7331/tcp": {}
+      },
+      "Env": [
+        "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "APP_VERSION=0.9.89-dev",
+        "APP_CHANNEL=DEV",
+        "APP_HOST=0.0.0.0",
+        "APP_PORT=21222",
+        "STATIC_DIR=/app/static",
+        "STATE_DIR=/data/state",
+        "FIVETRATUM_NATIVE_POOL_STREAMS=1",
+        "MUX_PLATFORM=umbrel"
+      ],
+      "Entrypoint": [
+        "/app/5tratmux"
+      ],
+      "WorkingDir": "/app",
+      "Labels": {
+        "com.5tratmux.platform": "umbrel",
+        "com.5tratumos.channel": "DEV",
+        "com.5tratumos.closed-source-runtime": "true",
+        "org.opencontainers.image.description": "Native 5tratumOS hash router",
+        "org.opencontainers.image.revision": "a4863974db690a78cfc405a489d5481155944a92",
+        "org.opencontainers.image.source": "https://github.com/WillItMod/5tratMux_Build",
+        "org.opencontainers.image.title": "5tratMux",
+        "org.opencontainers.image.version": "0.9.89-dev"
+      }
+    },
+    "orderedRootfsDiffIDs": [
+      "sha256:dffde27e47b1a49c13d02cea2eb7f917ba25136c4d2f25dd4c09c0f74e182322",
+      "sha256:e318f31fe0c9d6ad1e1a0538324027b4cd5cb96f4dc3cc56d3ad2dcebffb2f16",
+      "sha256:dd662a26ffcf9242a0d8a2a7864d11efa81b0f95c8e1bbd259af74f9366476ff",
+      "sha256:3567d014ac6353a03637da9d3f1c77c91da450e9569ad34ded15da869d627978",
+      "sha256:f0e49f456fc4254bdbc719c854f5095d4bb1743d489b60a0de07e8b7adab75ec",
+      "sha256:7f7b666d4020314069c088622e02b19f106763bbb66b78f37093cb8996d58ae2"
+    ],
+    "staticHashes": {
+      "app/5tratmux": "cc3b4d05284827a5af64934e3fb9090057e8a49f71eb7aaafb7d190bdd347162",
+      "app/static/5tratmux.png": "3eef68f8307de4df7a43386b2dbc3cdaa2b9e97423c93945c18e6be3256ad9e8",
+      "app/static/app.css": "41dbfd8aeb3429cace6957782977f93d4a9bd28a42cc2ca536e5315f68f2eede",
+      "app/static/app.js": "e206d61c3116aa3c7f0d08b02e9deea635086a31b10102fe24d45a83011c6eac",
+      "app/static/auth.css": "6ab5c920748f12c1cdf29fa388d48d0c596a3c315e3c2fcb422f045aa8772853",
+      "app/static/auth.js": "884e3d506d9b4a5f6f1ccaf07968b3c33010012d3b39120c0bcb22117827a557",
+      "app/static/block-candidates.js": "c26562b603c3d646211a464fe6ae038cb55f96f564346da7fdc96b6ed336bc6a",
+      "app/static/celebrations/donut/01-honey-glaze.png": "0b10b8f162748c6c22455aef120392ea1c499b72f10f0138380e427bf6eebf8d",
+      "app/static/celebrations/donut/02-strawberry-sprinkles.png": "daf1d07f7291ac8552aa4e56c5727baeffed893e872408959c95ba5b8012136c",
+      "app/static/celebrations/donut/03-chocolate-glaze.png": "be1fa689058aa5aaf9c210f05f1f1db07e7fcd1674954b3150ef281618f9891c",
+      "app/static/celebrations/donut/04-icy-cyan.png": "daaa3078992fa9ba6ed904fcb0baae9d2463538d9db048520b251186846b8860",
+      "app/static/celebrations/donut/05-violet-galaxy.png": "b0bb4c19cdc4e321593a1f42ad4c57db07e2257607523714ff46c55f95faea1c",
+      "app/static/celebrations/donut/06-caramel-party.png": "db48fe6eec74ea2d666099354797ff9f1c855b1df68958aff96c59cd2a22653d",
+      "app/static/coin-icons/5trat-roundel.png": "5ffbe0d62b41f7e5964f78c757790bf6b29bd1d47387fe7c3cf18633ccfd5857",
+      "app/static/coin-icons/5trat.png": "5ffbe0d62b41f7e5964f78c757790bf6b29bd1d47387fe7c3cf18633ccfd5857",
+      "app/static/coin-icons/bch.png": "444a5df71eb146dcdb605e4ff56b10811f27c31dce28cbf5dee37858f6e577ad",
+      "app/static/coin-icons/bch2.png": "bd68bd14b531547a07066a92537ce8092fccef2d9c9f9c062c552410847e75a5",
+      "app/static/coin-icons/btc.png": "ebc3a7fd60aaed829245b3e010a91bfbd59619f4b302e31151875685cd01cc96",
+      "app/static/coin-icons/dgb.png": "603c57f113e498ba5805cfcafaf70ffb75159203bd32cac9d363b5540a2fb60a",
+      "app/static/coin-icons/doge.png": "3605f94c4674b73f60b20d9f3069eca84cc8d3d3370fc91de0cd9bc6d7e44a90",
+      "app/static/coin-icons/ltc.png": "635cbd5c4f2676a4f9287331eddb4fdae18114878cf9f45fefc068922628f368",
+      "app/static/coin-icons/ppc.png": "ebdeba2820078603c89d56da026c2aa076a4a1d05643bfce29d9e6e18d09b945",
+      "app/static/coin-icons/xec.png": "098fa8343c985444626769fc17691c8b4cabde65003c07e759f4a69423577500",
+      "app/static/i18n.js": "39207d38874e344b81ec46931922f3bf872552d61980dba82d74dea063f223f9",
+      "app/static/index.html": "6a658c514834c17f374d515a3655f543030dcb4e6d27174788072c22fb9faa0a",
+      "app/static/local-ai.css": "f003fe516a516dcc59c609cc6054b42c7b13b17859555515eb8595f022d152b0",
+      "app/static/local-ai.mjs": "5fd6704859d553f2b13c20083235dc672a14ce2029f8ca1f466cfb5ee9cfc47a",
+      "app/static/locales/ar.json": "0e3eac001c01f4301ccb560830c2efa8ce94aa342209d8dd105ab1ed0e1740ab",
+      "app/static/locales/de.json": "07f4622800e309a884b09d365679f02739ef111d26edf009cdfe77c5f4431973",
+      "app/static/locales/en-PI.json": "df6722a23f98f68d28a5085806497d6d8f6433a54bf14034c2f92916817d1699",
+      "app/static/locales/en.json": "d60bdd03cad3eb04af6dca9de8d4737d0afbdfad71eb7bf8a9088982c2c1d79d",
+      "app/static/locales/es.json": "8ac086912cfa1875b0254a60dda552b71bc3acba195300c05c612a438157b8bf",
+      "app/static/locales/fr.json": "9c85bffd3953e4e9db3dbbfdc7fe328a5824c7ca0f3222345e80e8c70f33f69f",
+      "app/static/locales/it.json": "a1c1dd3f7aa21d0ba5a8f7202068677513760b5c93fd84e9ac7c3a09f44b5008",
+      "app/static/locales/ja.json": "8c5d7c31e3603680e63d233c895257f59d6e5433be0344f59d911368fa68d104",
+      "app/static/locales/ko.json": "507e2e01301835c3da84826b3fb11f2b8b00207138d403374d582d67230c9c14",
+      "app/static/locales/nl.json": "8b49c575309f369f2ac1d6a7e9e8f9dac8c9a26f24556bd2e08510c9b9f192db",
+      "app/static/locales/pl.json": "c557e2d038d49034e9465b0ff0fe3b10462ad44034407dbf3c8e87ed61f0c5b7",
+      "app/static/locales/pt-BR.json": "63f4652f7ee7e6e139a5c3feb4f267a07b72aad8bed28ada237ccb94fff863a3",
+      "app/static/locales/ru.json": "22bb5c7abc58044b4ee64d8819c0c8369d1d42f25fb19c1dd84deb34e5866d2c",
+      "app/static/locales/tr.json": "cb7899b0f09f43dba53b769fcd61af4aee9dea7e12e8295c83290d42888ad681",
+      "app/static/locales/zh-Hans.json": "f8ce8f0cce05e9d1b4d17e1417f3ba1065e2c248cbc76a70aac1195fb3083aca",
+      "app/static/locales/zh-Hant.json": "4da49b0cc2c44d2b5dbf4d3d4436c017ab21411bac55593c31f32f30a03b6753",
+      "app/static/login.html": "949025dcaf89e368bda16811d7956eb9d2bca0feaeff76b7dfaf4a4b5153604c",
+      "app/static/miner-icons/asic.svg": "c9b9aa3abbd155d7dced9f8b4b200ad4bc091d80d117cb8fb8bd1580b3b5e69f",
+      "app/static/miner-icons/avalon.svg": "73fa40aaa6e2dc7c2d9d1580e788f640069f8c15531f80d646f1fc87e3e8eacf",
+      "app/static/miner-icons/axe.svg": "81f56ef7b7ac95f552eec5eb0d01b424a346e8d07420770a3ec334ea1b9a8c36",
+      "app/static/miner-icons/nerd.svg": "f8cd322f5600bd90188723825fd083f9ef9ad643ca5f2fd5bf8fbdfc714e82db",
+      "app/static/network-dns.mjs": "a4c3bd47291b047a310f6c9a3bf087a35f7c8c9e8df1faccefe355946c194ec8",
+      "app/static/standalone-ui.css": "560470b264da7b1ab41fddd419cb84b7b60cbc8ee3af519c35540c23ae53c3ac",
+      "app/static/standalone-ui.js": "4ee4f03fdaf58941697196948ab2ddee54591936e60f077efcf056052d37af44",
+      "app/static/target-icons/5tratsmack.png": "42a5a30a61f8893876fc329ad70661aafad223ccf2d3eee4643b994d7f1e911f",
+      "app/static/target-icons/axebch.png": "f9cacdee9ee4e6ee39023179f2f4dd2a1ae62b16b79c1a26e3920150cecb8ef2",
+      "app/static/target-icons/axebtc.png": "b3c21326c6029bb00b33084f7f5fba447994cb46c104b804a89552e0c97a86aa",
+      "app/static/target-icons/axedgb.png": "36afd9fbad5fff9731987310849777268afd38ebe0846f26591ec26eb4b7c4b5",
+      "app/static/target-icons/axeppc.png": "6a86945e06a1b69e76fb999887d3d4517342da24374dccb83bdfafb255b5d6a2",
+      "app/static/target-icons/axexec.png": "ba637f15ae8c9e11eb20b66a75de41cfb443986aded05107ddc4d1826917b2f8",
+      "app/static/target-icons/powpow.png": "8f9a5946386bceb78bc7d9dcc4d863b9375230aefa17c6cf33efd38499e84731"
+    },
+    "packageVerifiedDebianBaseSupportScripts": {
+      "usr/share/gcc/python/libstdcxx/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "usr/share/gcc/python/libstdcxx/v6/__init__.py": "f904daea3a5c91d7b336377a93a85eaa0060842810230704f4c0b702b4154c6a",
+      "usr/share/gcc/python/libstdcxx/v6/printers.py": "a11707c4086bfff865bb6533fe4a64729cea151955d692f4b7c71d050d09013b",
+      "usr/share/gcc/python/libstdcxx/v6/xmethods.py": "ca0a5c9a7f946784e1bc97407fce251f481bfbbd9813a85d628ad602af4b3847",
+      "usr/share/gdb/auto-load/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.30-gdb.py": "0759a8654f71c7b72ada1bf863ceeb7f23c794ef716c27196a2aec490cfce242"
+    },
+    "allDistributedLayersAudited": true,
+    "packageVerifiedDebianBaseCryptoFixtures": {
+      "usr/lib/aarch64-linux-gnu/libgnutls.so.30.34.3": {
+        "sha256": "a28310df0a36465608473face05bf89b87759804bd0df83b161d564b9804b3fc",
+        "bytes": 2303440,
+        "markerCount": 9,
+        "layerIndex": 0,
+        "scope": "Reviewed public Debian GnuTLS crypto self-test fixtures"
+      }
+    },
+    "allLayerDigestsVerified": true,
+    "noApplicationPythonSources": true,
+    "noSourceMaps": true,
+    "noApplicationPrivateKeyMaterial": true
+  },
+  "limitations": {
+    "runtimeExecutionClaimed": false,
+    "modelInferenceClaimed": false,
+    "publicPublicationClaimed": false
+  },
+  "wrapperBinding": {
+    "nativePayloadExactlyPreserved": true,
+    "orderedRootfsExactlyPreserved": true,
+    "completeConfigOnlyExpectedMetadataChanges": true,
+    "baseOCIIndex": "sha256:cbddfe76a21d711ebbaccb93a56fdc9f13e35a49ed2a8acbb7cc624091c6db4c",
+    "nativeBaseProof": "/Users/johnny/Documents/AI LLM/mux-support-fix-20261130/dist/release-0.9.89-final/arm64-native-audit.json",
+    "nativeBaseProofSHA256": "3f015c4d8ee4dc73ead8a31d7f1477389e17254e877e46c027a00cd0595151b3"
+  }
+}
