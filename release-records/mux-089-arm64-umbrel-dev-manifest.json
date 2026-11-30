@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "mediaType": "application/vnd.oci.image.manifest.v1+json",
+  "config": {
+    "mediaType": "application/vnd.oci.image.config.v1+json",
+    "digest": "sha256:51729a3c412e40ce96bf5aecdf377ac6018511fa9c1bf28f24098a133bd6438f",
+    "size": 4498
+  },
+  "layers": [
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:7f1aa0b5c351d0542b2066749ed47608e5873bcdd1fd14f4df6f0a05cac02f8e",
+      "size": 28144305
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:8a24adcf053c15fcf634ea7ed3550e901ab49586c7a5688e49b1cef638655cc7",
+      "size": 93
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:e29da7b0354cb1300c537c9744c83ee9e470dc3645d451fa7483a1dd8ff8ed5d",
+      "size": 18382115
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:22502055a829d2f9d5fce6ac5375eaa8247e723907e9be298662cd58d81dd601",
+      "size": 16523889
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:896d794f2da28ff61acfb8de5ab767a34cd3f2ce93f8d17dd03feab9a7f698cc",
+      "size": 14275557
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:1c209d30a959907f376f62da6247e1edd0e23526b17484861a051edc244958ae",
+      "size": 7787396
+    }
+  ]
+}

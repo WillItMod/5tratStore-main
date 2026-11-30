@@ -141,6 +141,20 @@ def validate_baseline(root=ROOT):
         spec.loader.exec_module(dgb_core)
         dgb_core.validate(root)
     node_core_changed = node_core.changed_files(root) if node_core is not None else set()
+    smack = None
+    if (root / 'SMACK-WORKER-FLEET-2026-11-30.json').is_file():
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('smack_worker_powpow_predecessor', root / 'scripts/smack_store_release.py')
+        smack = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(smack)
+        smack.validate_current_files(root)
+    mux = None
+    if (root / 'MUX-UMBREL-0.9.89-2026-11-30.json').is_file():
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('mux_089_powpow_predecessor', root / 'scripts/mux_local_ai_umbrel_089_release.py')
+        mux = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mux)
+        mux.validate(root)
     for name in protected:
         path = root / name
         assert path.is_file() and not path.is_symlink(), f"Protected predecessor file missing: {name}"
@@ -151,6 +165,10 @@ def validate_baseline(root=ROOT):
             raw = node_core.current_bytes(root, name)
         if dgb_core is not None and name in dgb_core.CHANGED:
             raw = dgb_core.current_bytes(root, name)
+        if smack is not None and name.startswith(smack.APP + '/'):
+            raw = smack.previous_worker_bytes(root, name, raw)
+        if mux is not None and name.startswith(mux.APP + '/'):
+            raw = mux.previous_package_bytes(root, name, raw)
         assert raw == baseline_bytes(name, root), f"Protected predecessor file changed: {name}"
         mode = git(root, "ls-tree", BASELINE, "--", name).decode().split()[0]
         assert stat.S_IMODE(path.stat().st_mode) == int(mode, 8) & 0o777, f"Protected predecessor mode changed: {name}"

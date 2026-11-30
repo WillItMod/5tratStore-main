@@ -15,6 +15,8 @@ on:
       - "tests/test_mux_local_ai_umbrel_compiled_release.py"
       - "tests/test_mux_local_ai_umbrel_successor_release.py"
       - "tests/test_mux_local_ai_umbrel_087_evidence.py"
+      - "tests/test_mux_local_ai_umbrel_089_release.py"
+      - "tests/test_mux_local_ai_umbrel_089_evidence.py"
       - "tests/fixtures/**"
       - ".github/workflows/validate-mux-umbrel.yml"
   push:
@@ -32,6 +34,8 @@ on:
       - "tests/test_mux_local_ai_umbrel_compiled_release.py"
       - "tests/test_mux_local_ai_umbrel_successor_release.py"
       - "tests/test_mux_local_ai_umbrel_087_evidence.py"
+      - "tests/test_mux_local_ai_umbrel_089_release.py"
+      - "tests/test_mux_local_ai_umbrel_089_evidence.py"
       - "tests/fixtures/**"
       - ".github/workflows/validate-mux-umbrel.yml"
 
@@ -59,3 +63,5 @@ jobs:
           python3 -m unittest discover -s tests -p test_mux_local_ai_umbrel_compiled_release.py -v
           python3 -m unittest discover -s tests -p test_mux_local_ai_umbrel_successor_release.py -v
           python3 -m unittest discover -s tests -p test_mux_local_ai_umbrel_087_evidence.py -v
+          python3 -m unittest discover -s tests -p test_mux_local_ai_umbrel_089_release.py -v
+          python3 -m unittest discover -s tests -p test_mux_local_ai_umbrel_089_evidence.py -v

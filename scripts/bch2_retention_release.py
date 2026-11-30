@@ -167,6 +167,12 @@ def validate(root=ROOT, *, check_baseline=False):
             smack_successor = importlib.util.module_from_spec(spec)
             spec.loader.exec_module(smack_successor)
             protected = smack_successor.historical_protected_paths(root, row['baselineCommit'], protected)
+        if (root / 'MUX-UMBREL-0.9.89-2026-11-30.json').is_file():
+            import importlib.util
+            spec = importlib.util.spec_from_file_location('mux_089_retention_predecessor', root / 'scripts/mux_local_ai_umbrel_089_release.py')
+            mux_successor = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(mux_successor)
+            protected = mux_successor.historical_protected_paths(root, row['baselineCommit'], protected)
         assert not git(root, 'diff', '--name-only', row['baselineCommit'], '--', *protected).strip(), 'Other application changed'
     return row
 

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "status": "qualified-protected-release",
+  "appId": "willitmod-dev-5tratmux",
+  "channel": "MAIN",
+  "version": "0.9.89",
+  "source": {
+    "sourceRevision": "a4863974db690a78cfc405a489d5481155944a92",
+    "sourceTree": "0bf8e6cb3bbc6acd9197a3e45df9c045a8121973"
+  },
+  "imageRef": "ghcr.io/willitmod/5tratmux-app:0.9.89-umbrel@sha256:f0838e56832a4232baf5bc02d993becb58d64053cf2e334037fe13b4261c99ba",
+  "localAIImageRef": "ghcr.io/willitmod/5tratmux-app:local-ai-0.1.11-umbrel@sha256:1d43ac1c696733f4d2eb3097b4c8ea501091be0489921ebf53a44fffe333314f",
+  "platforms": {
+    "amd64": {
+      "manifestDigest": "sha256:4f7695d791902d859e4c702dd32e29f5c7179030d80df8bcc87b327cc7d725e4",
+      "configDigest": "sha256:427cd371f82ae3216ae2b78d530fada0aa7cad40adedee9876b25eb5abac5e1e"
+    },
+    "arm64": {
+      "manifestDigest": "sha256:2dca7bd185802c2faf2f4e95449ed98a07bf27773acf5168cf795db11b90016d",
+      "configDigest": "sha256:42e0c196dde8119113e87e6638ce52454c12f1946500145060468765cfa826a0"
+    }
+  },
+  "localAIPlatforms": {
+    "amd64": {
+      "configDigest": "sha256:1876e73dd8af2d63286d0e3588b245a09e1ae8ab930ee1aa4c78b11d8d5610b3",
+      "manifestDigest": "sha256:33fd976093e46271757c52f2cbe6fd5097c0a1141cf384fe4e2851d881450a8e"
+    },
+    "arm64": {
+      "configDigest": "sha256:013b202ab399cb11157c88a4c9bdcebfe2f07b3c1653e16d0000bb3f38f79e4a",
+      "manifestDigest": "sha256:e67e095d87b6c87020785ab63c82ca0e0f451aa7a537ff11ebb02e12bfdc5d96"
+    }
+  },
+  "predecessor": {
+    "record": "MUX-UMBREL-0.9.87-2026-11-30.json",
+    "sha256": "7c067082550d090b320980c4cc15bbd8ef1aebacf2c1279f19196640eba00600",
+    "delivery": {
+      "path": "release-records/mux-087-main-evidence.json",
+      "sha256": "f799070e3f743c3f8163e755a195c144f57bde2f31c2cce1105ec8c665788638"
+    }
+  },
+  "packageFiles": {
+    "willitmod-dev-5tratmux/data/.gitkeep": {
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "mode": "0o644"
+    },
+    "willitmod-dev-5tratmux/docker-compose.yml": {
+      "sha256": "b102d5b109445dd81bd04bfeab883cf73d88022975a095bf8de98c2a1e85c78e",
+      "mode": "0o644"
+    },
+    "willitmod-dev-5tratmux/hooks/pre-start": {
+      "sha256": "fb25f9246aff606a00567ec0a0333b49397bf988b30deaff0c3da5baaaa4eb6e",
+      "mode": "0o755"
+    },
+    "willitmod-dev-5tratmux/icon.png": {
+      "sha256": "3eef68f8307de4df7a43386b2dbc3cdaa2b9e97423c93945c18e6be3256ad9e8",
+      "mode": "0o644"
+    },
+    "willitmod-dev-5tratmux/umbrel-app.yml": {
+      "sha256": "5ea8c060ec82e2d553014aa43fad0824e25fd3a8dbbc8199f4d83dfb25fd5216",
+      "mode": "0o644"
+    }
+  },
+  "previousReleaseNotes": "Local AI interprets the complete instruction before the checked planner allocates miners. Automatic missions no longer wait for manual meaning approval, and named miners must be available before their routing requirements can be applied. Preserves attack exclusions and existing layouts, with a wider responsive review panel. Includes the matched Local AI 0.1.11 companion.",
+  "releaseNotePrefix": "Counts healthy miners excluded from MUX attacks when sizing pool difficulty, explains unavailable recommendations and external pool eligibility, and separates the last applied Fleet Router plan from measured delivery. Stopped or deselected pools are identified without changing saved mining settings. Connected miners awaiting high-difficulty shares are distinguished from mining faults, while accepted-share age and real warnings remain visible. The Local AI 0.1.11 companion, ports, storage and authentication remain unchanged.",
+  "publication": {
+    "path": "release-records/mux-089-main-evidence.json",
+    "sha256": "3e6fdc51c3e80ac848227f9c4641b5fee4d81e3c3a961466755fed2adae420ea"
+  }
+}

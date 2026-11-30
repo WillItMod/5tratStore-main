@@ -1,0 +1,35 @@
+{
+  "sourceRevision": "a4863974db690a78cfc405a489d5481155944a92",
+  "sourceTree": "0bf8e6cb3bbc6acd9197a3e45df9c045a8121973",
+  "result": "PASS",
+  "groups": [
+    {
+      "group": "python",
+      "result": "PASS",
+      "commands": 1,
+      "logSha256": "654ea314395a856a9f43154e75589886c4770298f9e563e01e66ba4ad10b5956",
+      "elapsedSeconds": 64.9
+    },
+    {
+      "group": "local-ai",
+      "result": "PASS",
+      "commands": 1,
+      "logSha256": "0ea5d91193d95ea190b280f220d7d39220f732771144e20a1a94bf2f8aba1f39",
+      "elapsedSeconds": 6.2
+    },
+    {
+      "group": "node",
+      "result": "PASS",
+      "commands": 38,
+      "logSha256": "bb1e8fcb033ce85abbd3b4700de561d480aadf32616fc31444fc615b7ef6252e",
+      "elapsedSeconds": 3.0
+    },
+    {
+      "group": "web",
+      "result": "PASS",
+      "commands": 1,
+      "logSha256": "7a84a00abf25539e1c4ec164d6327920a34ae7a5ca3df2ff729ae2baf4cfb3c9",
+      "elapsedSeconds": 3.6
+    }
+  ]
+}

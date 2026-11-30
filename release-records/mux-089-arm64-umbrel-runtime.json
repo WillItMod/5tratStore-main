@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "kind": "mux-0.9.89-isolated-runtime-smoke",
+  "result": "PASS",
+  "sourceRevision": "a4863974db690a78cfc405a489d5481155944a92",
+  "sourceTree": "0bf8e6cb3bbc6acd9197a3e45df9c045a8121973",
+  "imageRef": "5tratmux-umbrel:0.9.89-arm64",
+  "version": "0.9.89",
+  "channel": "MAIN",
+  "architecture": "arm64",
+  "umbrel": true,
+  "dockerContext": "colima-fivetrat-build",
+  "imageID": "sha256:4582fa23e4527f783eae921fb5bbee518e4b370bde5e82f46d28b6b8654729a8",
+  "imageDescriptor": {
+    "mediaType": "application/vnd.oci.image.index.v1+json",
+    "digest": "sha256:4582fa23e4527f783eae921fb5bbee518e4b370bde5e82f46d28b6b8654729a8",
+    "size": 857,
+    "annotations": {
+      "io.containerd.image.name": "docker.io/library/5tratmux-umbrel:0.9.89-arm64",
+      "org.opencontainers.image.created": "2026-11-30T17:36:07Z",
+      "org.opencontainers.image.ref.name": "0.9.89-arm64"
+    }
+  },
+  "execution": {
+    "hostArchitecture": "aarch64",
+    "targetArchitecture": "arm64",
+    "mode": "native-arm64",
+    "nativeTargetExecution": true,
+    "rosettaRegistrationVerified": false
+  },
+  "binding": {
+    "format": "oci-layout",
+    "archiveSHA256": "e4e21a10d18e4e1c24d1aa6300c82ae89898229e5e2f8bdef2e15be471b40350",
+    "archiveBytes": 87493632,
+    "configDigest": "sha256:42e0c196dde8119113e87e6638ce52454c12f1946500145060468765cfa826a0",
+    "runtimeManifestDigest": "sha256:2dca7bd185802c2faf2f4e95449ed98a07bf27773acf5168cf795db11b90016d",
+    "ociRootDigests": [
+      "sha256:4582fa23e4527f783eae921fb5bbee518e4b370bde5e82f46d28b6b8654729a8"
+    ],
+    "runtimeConfig": {
+      "User": "1000:1000",
+      "ExposedPorts": {
+        "21222/tcp": {},
+        "7331/tcp": {}
+      },
+      "Env": [
+        "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "APP_VERSION=0.9.89",
+        "APP_CHANNEL=MAIN",
+        "APP_HOST=0.0.0.0",
+        "APP_PORT=21222",
+        "STATIC_DIR=/app/static",
+        "STATE_DIR=/data/state",
+        "FIVETRATUM_NATIVE_POOL_STREAMS=1",
+        "MUX_PLATFORM=umbrel"
+      ],
+      "Entrypoint": [
+        "/app/5tratmux"
+      ],
+      "WorkingDir": "/app",
+      "Labels": {
+        "com.5tratmux.platform": "umbrel",
+        "com.5tratumos.channel": "MAIN",
+        "com.5tratumos.closed-source-runtime": "true",
+        "org.opencontainers.image.description": "Native 5tratumOS hash router",
+        "org.opencontainers.image.revision": "a4863974db690a78cfc405a489d5481155944a92",
+        "org.opencontainers.image.source": "https://github.com/WillItMod/5tratMux_Build",
+        "org.opencontainers.image.title": "5tratMux",
+        "org.opencontainers.image.version": "0.9.89"
+      }
+    },
+    "orderedRootfsDiffIDs": [
+      "sha256:dffde27e47b1a49c13d02cea2eb7f917ba25136c4d2f25dd4c09c0f74e182322",
+      "sha256:e318f31fe0c9d6ad1e1a0538324027b4cd5cb96f4dc3cc56d3ad2dcebffb2f16",
+      "sha256:dd662a26ffcf9242a0d8a2a7864d11efa81b0f95c8e1bbd259af74f9366476ff",
+      "sha256:3567d014ac6353a03637da9d3f1c77c91da450e9569ad34ded15da869d627978",
+      "sha256:f0e49f456fc4254bdbc719c854f5095d4bb1743d489b60a0de07e8b7adab75ec",
+      "sha256:7f7b666d4020314069c088622e02b19f106763bbb66b78f37093cb8996d58ae2"
+    ],
+    "staticHashes": {
+      "5tratmux.png": "3eef68f8307de4df7a43386b2dbc3cdaa2b9e97423c93945c18e6be3256ad9e8",
+      "app.css": "41dbfd8aeb3429cace6957782977f93d4a9bd28a42cc2ca536e5315f68f2eede",
+      "app.js": "e206d61c3116aa3c7f0d08b02e9deea635086a31b10102fe24d45a83011c6eac",
+      "auth.js": "884e3d506d9b4a5f6f1ccaf07968b3c33010012d3b39120c0bcb22117827a557",
+      "block-candidates.js": "c26562b603c3d646211a464fe6ae038cb55f96f564346da7fdc96b6ed336bc6a",
+      "index.html": "6a658c514834c17f374d515a3655f543030dcb4e6d27174788072c22fb9faa0a",
+      "local-ai.mjs": "5fd6704859d553f2b13c20083235dc672a14ce2029f8ca1f466cfb5ee9cfc47a",
+      "network-dns.mjs": "a4c3bd47291b047a310f6c9a3bf087a35f7c8c9e8df1faccefe355946c194ec8",
+      "standalone-ui.js": "4ee4f03fdaf58941697196948ab2ddee54591936e60f077efcf056052d37af44"
+    },
+    "protectedExecutableSHA256": "cc3b4d05284827a5af64934e3fb9090057e8a49f71eb7aaafb7d190bdd347162",
+    "providedArchive": true,
+    "archivePath": "/Users/johnny/Documents/AI LLM/mux-support-fix-20261130/dist/release-0.9.89-final/arm64-umbrel.oci.tar",
+    "inspectedCompleteRuntimeConfigEqualsArchive": true,
+    "inspectedOrderedRootfsEqualsArchive": true,
+    "imageUnchangedDuringSmoke": true,
+    "metadata": {
+      "path": "/Users/johnny/Documents/AI LLM/mux-support-fix-20261130/dist/release-0.9.89-final/arm64-umbrel-build.json",
+      "sha256": "d262177ac8aaffc878a9b8b80ab2ada6fcab1d87d2770da5a4ecaf95f987752e",
+      "kind": "buildx-build-metadata"
+    }
+  },
+  "checks": {
+    "health": {
+      "status": 200,
+      "ok": true,
+      "version": "0.9.89",
+      "channel": "MAIN"
+    },
+    "operatorAuthentication": {
+      "unauthenticatedStatus": 401,
+      "generatedPasswordLoginStatus": 200,
+      "authenticatedPlatformStatus": 200,
+      "standalone": true,
+      "localAiLicenceRequired": false,
+      "paidRoutingLicenceRequired": true
+    },
+    "status": {
+      "httpStatus": 200,
+      "name": "5tratMux",
+      "version": "0.9.89",
+      "channel": "MAIN"
+    },
+    "staticAssets": {
+      "index.html": {
+        "status": 200,
+        "contentType": "text/html",
+        "sha256": "6a658c514834c17f374d515a3655f543030dcb4e6d27174788072c22fb9faa0a",
+        "equalsBoundArchive": true
+      },
+      "app.js": {
+        "status": 200,
+        "contentType": "application/javascript",
+        "sha256": "e206d61c3116aa3c7f0d08b02e9deea635086a31b10102fe24d45a83011c6eac",
+        "equalsBoundArchive": true
+      },
+      "app.css": {
+        "status": 200,
+        "contentType": "text/css",
+        "sha256": "41dbfd8aeb3429cace6957782977f93d4a9bd28a42cc2ca536e5315f68f2eede",
+        "equalsBoundArchive": true
+      },
+      "network-dns.mjs": {
+        "status": 200,
+        "contentType": "application/javascript",
+        "sha256": "a4c3bd47291b047a310f6c9a3bf087a35f7c8c9e8df1faccefe355946c194ec8",
+        "equalsBoundArchive": true
+      },
+      "auth.js": {
+        "status": 200,
+        "contentType": "application/javascript",
+        "sha256": "884e3d506d9b4a5f6f1ccaf07968b3c33010012d3b39120c0bcb22117827a557",
+        "equalsBoundArchive": true
+      },
+      "standalone-ui.js": {
+        "status": 200,
+        "contentType": "application/javascript",
+        "sha256": "4ee4f03fdaf58941697196948ab2ddee54591936e60f077efcf056052d37af44",
+        "equalsBoundArchive": true
+      },
+      "local-ai.mjs": {
+        "status": 200,
+        "contentType": "application/javascript",
+        "sha256": "5fd6704859d553f2b13c20083235dc672a14ce2029f8ca1f466cfb5ee9cfc47a",
+        "equalsBoundArchive": true
+      },
+      "block-candidates.js": {
+        "status": 200,
+        "contentType": "application/javascript",
+        "sha256": "c26562b603c3d646211a464fe6ae038cb55f96f564346da7fdc96b6ed336bc6a",
+        "equalsBoundArchive": true
+      },
+      "5tratmux.png": {
+        "status": 200,
+        "contentType": "image/png",
+        "sha256": "3eef68f8307de4df7a43386b2dbc3cdaa2b9e97423c93945c18e6be3256ad9e8",
+        "equalsBoundArchive": true
+      }
+    }
+  },
+  "isolation": {
+    "network": "none",
+    "publishedPorts": [],
+    "hostBindMounts": [],
+    "readOnlyRootfs": true,
+    "capDrop": [
+      "ALL"
+    ],
+    "noNewPrivileges": true,
+    "temporaryStateOnly": true,
+    "temporaryStateOwner": "1000:1000",
+    "ownedContainerRemoved": true,
+    "otherContainersModified": false
+  },
+  "limitations": {
+    "scope": "version-health-static-and-platform-auth-only",
+    "physicalMinerActions": 0,
+    "modelInferenceInvocations": 0,
+    "modelStartedOrDownloaded": false,
+    "companionStarted": false,
+    "productionTargetsTouched": false,
+    "nativeAMD64QualificationClaimed": false,
+    "liveInstallationAcceptanceClaimed": false,
+    "publicationPerformed": false
+  }
+}
