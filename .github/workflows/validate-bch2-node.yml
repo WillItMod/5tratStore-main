@@ -1,0 +1,47 @@
+name: Validate BCH2 v27.0.4 node release
+on:
+  pull_request:
+    paths:
+      - "willitmod-dev-axebch2/**"
+      - "BCH2-NODE-2026-12-03.json"
+      - "release-records/bch2-27.0.4-publication.json"
+      - "scripts/bch2_node_release.py"
+      - "scripts/bch2_retention_release.py"
+      - "scripts/health_release.py"
+      - "tests/app_version_normalization.py"
+      - "tests/test_app_version_normalization.py"
+      - "tests/test_bch2_node_release.py"
+      - ".github/workflows/validate-bch2-node.yml"
+  push:
+    branches: [main]
+    paths:
+      - "willitmod-dev-axebch2/**"
+      - "BCH2-NODE-2026-12-03.json"
+      - "release-records/bch2-27.0.4-publication.json"
+      - "scripts/bch2_node_release.py"
+      - "scripts/bch2_retention_release.py"
+      - "scripts/health_release.py"
+      - "tests/app_version_normalization.py"
+      - "tests/test_app_version_normalization.py"
+      - "tests/test_bch2_node_release.py"
+      - ".github/workflows/validate-bch2-node.yml"
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.11"
+      - run: python3 -m pip install PyYAML==6.0.3
+      - run: python3 scripts/bch2_node_release.py
+      - run: python3 scripts/bch2_retention_release.py
+      - run: python3 scripts/health_release.py
+      - run: python3 -m unittest discover -s tests -p test_bch2_node_release.py -v
+      - run: python3 -m unittest discover -s tests -p test_bch2_retention_permissions.py -v
+      - run: python3 -m unittest discover -s tests -p test_health_release.py -v
+      - run: python3 -m unittest discover -s tests -p test_app_version_normalization.py -v

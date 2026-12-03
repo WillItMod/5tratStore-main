@@ -14,7 +14,9 @@ APP = 'willitmod-dev-axebch2'
 RECORD = 'BCH2-RETENTION-PERMISSIONS-2026-10-21.json'
 BASELINES = {'MAIN': 'c5cc3768419b4bc41f70660d22261525e0c589dd', 'DEV': '88c855af13a1570f70a4e705cb34a0bc4dcdcb6c'}
 RECORD_SHA256 = {'MAIN': 'b2cf14720943054f2c830424eb63818630f2307677ed4bd57f3e84d141f53937', 'DEV': '8158ab6782ec35f6c4248918c09b06da0f408cdaf80a8b475e160675aa895570'}
-VERSIONS = {'MAIN': '0.2.3', 'DEV': '0.2.3-dev'}
+HISTORICAL_VERSIONS = {'MAIN': '0.2.3', 'DEV': '0.2.3-dev'}
+# Effective package versions include the independently verified node successor.
+VERSIONS = {'MAIN': '0.2.4', 'DEV': '0.2.4-dev'}
 NOTE = 'Startup permission repair preserves the OS-owned pool log retention lease. This prevents app restarts from blocking later OS updates. App checkpoint and accounting files remain writable. This recipe-only update retains the reviewed 0.2.2 application image, node and pool images, mining settings, payouts and stored data. An already blocked OS update needs the targeted recovery step before retrying.'
 OLD_PERMISSIONS = ('        chown -R 1000:1000 /data/ui /data/pool || true\n'
                    '        chmod -R ug+rwX /data/ui /data/pool || true\n')
@@ -47,7 +49,7 @@ def baseline_bytes(root, name):
 
 def expected_bytes(root, name):
     before = baseline_bytes(root, name)
-    version = VERSIONS[channel(root)]
+    version = HISTORICAL_VERSIONS[channel(root)]
     previous = '0.2.2' + ('-dev' if channel(root) == 'DEV' else '')
     if name == APP + '/docker-compose.yml':
         assert before.count(OLD_PERMISSIONS.encode()) == 1
@@ -68,13 +70,23 @@ def record(root=ROOT):
     value = json.loads(raw)
     assert (value['schemaVersion'], value['status']) == (1, 'qualified-recipe-fixtures')
     assert (value['appId'], value['channel'], value['version'], value['baselineCommit']) == (
-        APP, release_channel, VERSIONS[release_channel], BASELINES[release_channel])
+        APP, release_channel, HISTORICAL_VERSIONS[release_channel], BASELINES[release_channel])
     assert value['runtimeImagesChanged'] is False and value['applicationSourceChanged'] is False
     assert value['liveMinerRecoveryPerformed'] is False and value['physicalMiningQualified'] is False
     return value
 
 
+def node_successor(root=ROOT):
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('bch2_node_retention_successor', root / 'scripts/bch2_node_release.py')
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    assert VERSIONS == module.VERSIONS, 'Effective BCH2 versions differ from the exact node successor'
+    return module
+
+
 def previous_file_bytes(raw, name, root=ROOT):
+    raw = node_successor(root).previous_bytes(root, name, raw)
     row = record(root)
     assert raw == expected_bytes(root, name), 'Only the exact BCH2 retention permission repair and version metadata may change'
     assert sha(raw) == row['packageFiles'][name]['sha256'], 'BCH2 recipe package hash changed'
@@ -82,6 +94,7 @@ def previous_file_bytes(raw, name, root=ROOT):
 
 
 def previous_model(current, root=ROOT):
+    current = node_successor(root).previous_model(current, root)
     before = yaml.safe_load(baseline_bytes(root, APP + '/docker-compose.yml'))
     expected = yaml.safe_load(expected_bytes(root, APP + '/docker-compose.yml'))
     record(root)
@@ -90,6 +103,7 @@ def previous_model(current, root=ROOT):
 
 
 def previous_manifest(current, filename, root=ROOT):
+    current = node_successor(root).previous_manifest(current, filename, root)
     record(root)
     assert current == yaml.safe_load(expected_bytes(root, APP + '/' + filename)), 'Unreviewed BCH2 recipe manifest delta'
     return yaml.safe_load(baseline_bytes(root, APP + '/' + filename))
@@ -100,11 +114,15 @@ def package_version(app_id, historical, root=ROOT):
         return historical
     record(root)
     old = '0.2.2' + ('-dev' if channel(root) == 'DEV' else '')
-    assert historical in (old, VERSIONS[channel(root)]), 'Unreviewed BCH2 recipe predecessor version'
-    return VERSIONS[channel(root)]
+    successor = node_successor(root)
+    current_version = successor.VERSIONS[channel(root)]
+    assert historical in (old, HISTORICAL_VERSIONS[channel(root)], current_version), 'Unreviewed BCH2 recipe predecessor version'
+    return successor.package_version(app_id, HISTORICAL_VERSIONS[channel(root)], root)
 
 
 def validate(root=ROOT, *, check_baseline=False):
+    successor = node_successor(root)
+    current_release = successor.validate(root)
     row = record(root)
     names = git(root, 'ls-tree', '-r', '--name-only', row['baselineCommit'], '--', APP).decode().splitlines()
     paths = {str(p.relative_to(root)): p for p in (root / APP).rglob('*') if p.is_file() or p.is_symlink()}
@@ -116,7 +134,7 @@ def validate(root=ROOT, *, check_baseline=False):
         assert git(root, 'ls-tree', row['baselineCommit'], '--', name).decode().split()[0] == ('100755' if path.stat().st_mode & 0o111 else '100644')
         previous_file_bytes(path.read_bytes(), name, root)
     before = previous_model(yaml.safe_load((root / APP / 'docker-compose.yml').read_text()), root)
-    current = yaml.safe_load((root / APP / 'docker-compose.yml').read_text())
+    current = successor.previous_model(yaml.safe_load((root / APP / 'docker-compose.yml').read_text()), root)
     images = {name: service['image'] for name, service in current['services'].items() if 'image' in service}
     assert images == row['runtimeImages'] == {name: service['image'] for name, service in before['services'].items() if 'image' in service}
     assert current['x-5tratumos-stop-policy'] == before['x-5tratumos-stop-policy'], 'Retention admission identity changed'
@@ -158,9 +176,9 @@ def validate(root=ROOT, *, check_baseline=False):
         if (root / 'NODE-CORE-2026-11-10.json').is_file():
             import importlib.util
             spec = importlib.util.spec_from_file_location('node_core_retention_predecessor', root / 'scripts/node_core_release.py')
-            node_successor = importlib.util.module_from_spec(spec)
-            spec.loader.exec_module(node_successor)
-            protected = node_successor.historical_protected_paths(root, row['baselineCommit'], protected)
+            core_successor = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(core_successor)
+            protected = core_successor.historical_protected_paths(root, row['baselineCommit'], protected)
         if (root / 'SMACK-WORKER-FLEET-2026-11-30.json').is_file():
             import importlib.util
             spec = importlib.util.spec_from_file_location('smack_worker_retention_predecessor', root / 'scripts/smack_store_release.py')
@@ -174,7 +192,16 @@ def validate(root=ROOT, *, check_baseline=False):
             spec.loader.exec_module(mux_successor)
             protected = mux_successor.historical_protected_paths(root, row['baselineCommit'], protected)
         assert not git(root, 'diff', '--name-only', row['baselineCommit'], '--', *protected).strip(), 'Other application changed'
-    return row
+    # Expose effective metadata only after both the exact new node successor
+    # and the original permission fixtures passed their independent guards.
+    effective = copy.deepcopy(row)
+    effective['historicalPermissionReleaseVersion'] = row['version']
+    effective['version'] = current_release['version']
+    effective['runtimeImagesChanged'] = True
+    effective['nodeSuccessorRecord'] = node_successor(root).RECORD
+    live_model = yaml.safe_load((root / APP / 'docker-compose.yml').read_text())
+    effective['runtimeImages'] = {name: service['image'] for name, service in live_model['services'].items() if 'image' in service}
+    return effective
 
 
 if __name__ == '__main__':
@@ -183,4 +210,4 @@ if __name__ == '__main__':
     args = parser.parse_args()
     row = validate(check_baseline=args.check_baseline)
     print(json.dumps({'result': 'PASS', 'channel': row['channel'], 'version': row['version'],
-                      'scope': 'Recipe-only Alpine fixtures and native rendering; no live miner recovery'}))
+                      'scope': 'Original permission fixtures and exact node successor; no live miner recovery'}))

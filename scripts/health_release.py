@@ -136,6 +136,8 @@ def bch2_successor(root=ROOT):
 
 
 def previous_model(app_id, current, root=ROOT, *, historical_models=()):
+    if app_id == APPS[1]:
+        current = bch2_successor(root).node_successor(root).previous_model(current, root)
     node = node_successor(root)
     if node is not None:
         current = node.previous_node_model(app_id, current, root)
@@ -152,6 +154,8 @@ def previous_model(app_id, current, root=ROOT, *, historical_models=()):
 
 
 def previous_manifest(app_id, current, filename="umbrel-app.yml", root=ROOT):
+    if app_id == APPS[1]:
+        current = bch2_successor(root).node_successor(root).previous_manifest(current, filename, root)
     node = node_successor(root)
     if node is not None:
         current = node.previous_node_manifest(app_id, current, filename, root)

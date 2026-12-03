@@ -2,7 +2,7 @@ manifestVersion: 1
 id: willitmod-dev-axebch2
 category: altcoin
 name: "AxeBCH2"
-version: "0.2.3"
+version: "0.2.4"
 tagline: BCH2 node + solo pool (alpha)
 description: >-
   ALPHA RELEASE (DEV CHANNEL)
@@ -33,6 +33,8 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
+  Mandatory Bitcoin Cash II node update built from the official v27.0.4 tag. Install before block 92,736 (expected December 4, 2026 around 08:30 UTC). Pre-fork, unpruned mainnet nodes rebuild chainstate automatically. Late, pruned, testnet, stalled, or v27.0.3 nodes past block 91,800 need full -reindex; chainstate-only reindex is insufficient. Use CashAddr or legacy payout addresses. For custom addresstype/changetype or regtest configurations, follow the [upstream v27.0.4 instructions](https://github.com/BitcoincashII/bitcoincashII-core/releases/tag/v27.0.4). App and pool images, stored data, settings, ports, retention protection, and migration keys are preserved; this update requests no new automatic resync or reindex.
+
   Startup permission repair preserves the OS-owned pool log retention lease. This prevents app restarts from blocking later OS updates. App checkpoint and accounting files remain writable. This recipe-only update retains the reviewed 0.2.2 application image, node and pool images, mining settings, payouts and stored data. An already blocked OS update needs the targeted recovery step before retrying.
 
   Application health checks now respond without waiting for the node RPC. Slow or unavailable nodes remain visible in the detailed status APIs. Timed-out clients no longer produce broken-pipe tracebacks. Existing ports, node and pool images, mining configuration, payouts and stored data are retained. On 5tratumOS, update the OS to 0.8.36 before updating this app. OS 0.8.34 and 0.8.35 refuse this app update before pulling images, stopping apps or replacing the live Compose definition. Users on earlier OS versions must upgrade the OS first. Umbrel does not require this OS update.
