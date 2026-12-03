@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "status": "qualified-node-only",
+  "appId": "willitmod-dev-axebch2",
+  "channel": "MAIN",
+  "version": "0.2.4",
+  "previousVersion": "0.2.3",
+  "baselineCommit": "a0d532260ff2afabcc599ac2f3c49811a4e21bba",
+  "previousNodeImageRef": "ghcr.io/willitmod/axebch2-node:0.1.34-fresh-entrypoint-dev-20261014@sha256:f90cbc4bc844a773b864c6f33300289a362b6ccd48aa014fd738578a608ca697",
+  "nodeImageRef": "ghcr.io/willitmod/axebch2-node:27.0.4-20261203@sha256:86871f229aa607f94803d4cff06b974702aac372452db4ae7a66897939eedcb5",
+  "upstreamRepository": "https://github.com/BitcoincashII/bitcoincashII-core",
+  "upstreamTag": "v27.0.4",
+  "upstreamRevision": "1658361206875c653d8ebba1277685cae6c4b0f9",
+  "applicationImageChanged": false,
+  "poolImageChanged": false,
+  "retentionPolicyChanged": false,
+  "migrationKeysChanged": false,
+  "note": "Mandatory Bitcoin Cash II node update built from the official v27.0.4 tag. Install before block 92,736 (expected December 4, 2026 around 08:30 UTC). Pre-fork, unpruned mainnet nodes rebuild chainstate automatically. Late, pruned, testnet, stalled, or v27.0.3 nodes past block 91,800 need full -reindex; chainstate-only reindex is insufficient. Use CashAddr or legacy payout addresses. For custom addresstype/changetype or regtest configurations, follow the [upstream v27.0.4 instructions](https://github.com/BitcoincashII/bitcoincashII-core/releases/tag/v27.0.4). App and pool images, stored data, settings, ports, retention protection, and migration keys are preserved; this update requests no new automatic resync or reindex.",
+  "publication": {
+    "path": "release-records/bch2-27.0.4-publication.json",
+    "sha256": "9eaf3de1dee23d4a39db8e9fb8fab5c33fde0248057268ec109fdcbec650cdf4"
+  },
+  "packageFiles": {
+    "willitmod-dev-axebch2/icon.png": {
+      "sha256": "d62d9d0cb6ddd3eb8779dc10a162444d23f1d6dc3453f3fc0ef648396d09286c",
+      "mode": "0o644"
+    },
+    "willitmod-dev-axebch2/LICENSES.md": {
+      "sha256": "111d7be24fae760e9d28ca3ee13041a0d041a7a129dda0c23d4070ef98c1db2b",
+      "mode": "0o644"
+    },
+    "willitmod-dev-axebch2/global-app.yml": {
+      "sha256": "f2ffd96ca928cf86fe1b587505c98ff3b778551d7e8a1b40f60641a4ac1c118a",
+      "mode": "0o644"
+    },
+    "willitmod-dev-axebch2/umbrel-app.yml": {
+      "sha256": "f2ffd96ca928cf86fe1b587505c98ff3b778551d7e8a1b40f60641a4ac1c118a",
+      "mode": "0o644"
+    },
+    "willitmod-dev-axebch2/exports.sh": {
+      "sha256": "4b1ffe5ed6f521e6425a2a91e846aba614c5ad620e2db30388911e71d4000a9a",
+      "mode": "0o755"
+    },
+    "willitmod-dev-axebch2/docker-compose.yml": {
+      "sha256": "7f5d2b4ff7866aa3b4b11754f18cdd0106f845199f5ad8909a3778f486a32adb",
+      "mode": "0o644"
+    },
+    "willitmod-dev-axebch2/images/2.png": {
+      "sha256": "d62d9d0cb6ddd3eb8779dc10a162444d23f1d6dc3453f3fc0ef648396d09286c",
+      "mode": "0o644"
+    },
+    "willitmod-dev-axebch2/images/1.png": {
+      "sha256": "d62d9d0cb6ddd3eb8779dc10a162444d23f1d6dc3453f3fc0ef648396d09286c",
+      "mode": "0o644"
+    }
+  },
+  "sourceArchiveSHA256": "67e1529b3bcf6a11567c0247980c90bcecbf238e55e0a651313a763e720402ea"
+}

@@ -128,8 +128,10 @@ def package_version(app_id, historical):
     row = contract()["apps"].get(app_id)
     if row is not None:
         current_health_version = health_release.version(app_id, RECORD["channel"]) if app_id in health_release.APPS else None
-        recipe_version = health_release.bch2_successor(ROOT).VERSIONS[RECORD['channel']] if app_id == APP else None
+        recipe_version = health_release.bch2_successor(ROOT).HISTORICAL_VERSIONS[RECORD['channel']] if app_id == APP else None
         accepted = (row["beforeVersion"], row["version"]) + ((current_health_version,) if current_health_version else ()) + ((recipe_version,) if recipe_version else ())
+        if app_id == APP:
+            accepted += (health_release.bch2_successor(ROOT).node_successor(ROOT).VERSIONS[RECORD['channel']],)
         assert historical in accepted, "Unreviewed preceding package version"
         historical = row["version"]
     current = health_release.package_version(app_id, historical, ROOT)

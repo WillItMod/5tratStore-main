@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "imageRef": "ghcr.io/willitmod/axebch2-node:27.0.4-20261203@sha256:86871f229aa607f94803d4cff06b974702aac372452db4ae7a66897939eedcb5",
+  "indexDigest": "sha256:86871f229aa607f94803d4cff06b974702aac372452db4ae7a66897939eedcb5",
+  "upstreamRepository": "https://github.com/BitcoincashII/bitcoincashII-core",
+  "upstreamTag": "v27.0.4",
+  "upstreamRevision": "1658361206875c653d8ebba1277685cae6c4b0f9",
+  "sourceArchiveSHA256": "67e1529b3bcf6a11567c0247980c90bcecbf238e55e0a651313a763e720402ea",
+  "sourceCompilerFlags": "-O2 -include cstddef",
+  "sourceRevision": "22579d9d051b4f5dd7aac1367a260236722dd83e",
+  "sourceTree": "926d8a1891a1e3b192c16f6fe3560d030d050883",
+  "workflowURL": "https://github.com/WillItMod/AxeBCH2_Build/actions/runs/47004573805",
+  "anonymousIndexAndBothPlatformsVerified": true,
+  "platforms": {
+    "amd64": {
+      "manifestDigest": "sha256:cd7dff8fdeab2b2ee02d8297aa91e97012c6118745b2f7cd756a00faa44c6f0f",
+      "configDigest": "sha256:32c8ec2bfe3a998c46c27d74c5bc8863d61ad62f8dd56da21ca8e616ef4dfb91",
+      "runtimeProof": {
+        "ok": true,
+        "image": "ghcr.io/willitmod/axebch2-node@sha256:cd7dff8fdeab2b2ee02d8297aa91e97012c6118745b2f7cd756a00faa44c6f0f",
+        "architecture": "amd64",
+        "native_host_architecture": "x86_64",
+        "image_id": "sha256:32c8ec2bfe3a998c46c27d74c5bc8863d61ad62f8dd56da21ca8e616ef4dfb91",
+        "platform_config_digest": "sha256:32c8ec2bfe3a998c46c27d74c5bc8863d61ad62f8dd56da21ca8e616ef4dfb91",
+        "repo_digests": [
+          "ghcr.io/willitmod/axebch2-node@sha256:cd7dff8fdeab2b2ee02d8297aa91e97012c6118745b2f7cd756a00faa44c6f0f"
+        ],
+        "labels": {
+          "io.willitmod.bch2.base-index": "sha256:031df736b6de4607ab26fdd686d51231f1523a9230a04944d3f922dd88fdbfdc",
+          "io.willitmod.bch2.entrypoint-sha256": "fa54a53f5c415e836f4b505ec5af4fb78a6b4a277a0a81be0d59124c81216591",
+          "io.willitmod.bch2.entrypoint-source": "23b4baa435ee10146b3dadff87c8fb3ec3789cf1",
+          "io.willitmod.bch2.runtime-base": "sha256:f90cbc4bc844a773b864c6f33300289a362b6ccd48aa014fd738578a608ca697",
+          "io.willitmod.bch2.source-archive-sha256": "67e1529b3bcf6a11567c0247980c90bcecbf238e55e0a651313a763e720402ea",
+          "io.willitmod.bch2.upstream-revision": "1658361206875c653d8ebba1277685cae6c4b0f9",
+          "io.willitmod.bch2.upstream-source": "https://github.com/BitcoincashII/bitcoincashII-core",
+          "io.willitmod.bch2.upstream-tag": "v27.0.4",
+          "org.opencontainers.image.revision": "22579d9d051b4f5dd7aac1367a260236722dd83e",
+          "org.opencontainers.image.source": "https://github.com/WillItMod/AxeBCH2_Build",
+          "org.opencontainers.image.version": "27.0.4"
+        },
+        "upstream_revision": "1658361206875c653d8ebba1277685cae6c4b0f9",
+        "upstream_tag": "v27.0.4",
+        "files": {
+          "/usr/local/bin/bitcoincashIId": {
+            "sha256": "31562efbc22c17f0b55917f3e2e757777806c4fc753f3633f7bd79963e430a68",
+            "bytes": 10728920,
+            "mode": "0755",
+            "uid": 0,
+            "gid": 0
+          },
+          "/usr/local/bin/bitcoincashII-cli": {
+            "sha256": "fe542e3bf579e553bd9927963903bf872f58cd73243f77e9857e1d739d79c8b4",
+            "bytes": 932392,
+            "mode": "0755",
+            "uid": 0,
+            "gid": 0
+          },
+          "/usr/local/bin/bch2-node-entrypoint": {
+            "sha256": "fa54a53f5c415e836f4b505ec5af4fb78a6b4a277a0a81be0d59124c81216591",
+            "bytes": 12819,
+            "mode": "0755",
+            "uid": 0,
+            "gid": 0
+          }
+        },
+        "entrypoint_matches_reviewed_source": true,
+        "binary_versions": {
+          "/usr/local/bin/bitcoincashIId": "Bitcoin Cash II version v27.0.4",
+          "/usr/local/bin/bitcoincashII-cli": "Bitcoin Cash II RPC client version v27.0.4"
+        },
+        "shared_libraries": {
+          "/usr/local/bin/bitcoincashIId": "linux-vdso.so.1 (0x00007f78af6f3000)\n\tlibminiupnpc.so.17 => /lib/x86_64-linux-gnu/libminiupnpc.so.17 (0x00007f78aec93000)\n\tlibnatpmp.so.1 => /lib/x86_64-linux-gnu/libnatpmp.so.1 (0x00007f78aec8e000)\n\tlibevent_pthreads-2.1.so.7 => /lib/x86_64-linux-gnu/libevent_pthreads-2.1.so.7 (0x00007f78aec89000)\n\tlibevent-2.1.so.7 => /lib/x86_64-linux-gnu/libevent-2.1.so.7 (0x00007f78aec34000)\n\tlibzmq.so.5 => /lib/x86_64-linux-gnu/libzmq.so.5 (0x00007f78aeb77000)\n\tlibstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007f78ae95b000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f78ae87b000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007f78ae85b000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f78ae679000)\n\tlibevent_core-2.1.so.7 => /lib/x86_64-linux-gnu/libevent_core-2.1.so.7 (0x00007f78ae643000)\n\tlibbsd.so.0 => /lib/x86_64-linux-gnu/libbsd.so.0 (0x00007f78ae62d000)\n\tlibsodium.so.23 => /lib/x86_64-linux-gnu/libsodium.so.23 (0x00007f78ae5d2000)\n\tlibpgm-5.3.so.0 => /lib/x86_64-linux-gnu/libpgm-5.3.so.0 (0x00007f78ae582000)\n\tlibnorm.so.1 => /lib/x86_64-linux-gnu/libnorm.so.1 (0x00007f78ae459000)\n\tlibgssapi_krb5.so.2 => /lib/x86_64-linux-gnu/libgssapi_krb5.so.2 (0x00007f78ae406000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007f78af6f5000)\n\tlibmd.so.0 => /lib/x86_64-linux-gnu/libmd.so.0 (0x00007f78ae3f9000)\n\tlibpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007f78ae3f2000)\n\tlibkrb5.so.3 => /lib/x86_64-linux-gnu/libkrb5.so.3 (0x00007f78ae318000)\n\tlibk5crypto.so.3 => /lib/x86_64-linux-gnu/libk5crypto.so.3 (0x00007f78ae2eb000)\n\tlibcom_err.so.2 => /lib/x86_64-linux-gnu/libcom_err.so.2 (0x00007f78ae2e5000)\n\tlibkrb5support.so.0 => /lib/x86_64-linux-gnu/libkrb5support.so.0 (0x00007f78ae2d7000)\n\tlibkeyutils.so.1 => /lib/x86_64-linux-gnu/libkeyutils.so.1 (0x00007f78ae2ce000)\n\tlibresolv.so.2 => /lib/x86_64-linux-gnu/libresolv.so.2 (0x00007f78ae2bd000)",
+          "/usr/local/bin/bitcoincashII-cli": "linux-vdso.so.1 (0x00007f431b6c2000)\n\tlibevent-2.1.so.7 => /lib/x86_64-linux-gnu/libevent-2.1.so.7 (0x00007f431b579000)\n\tlibstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007f431b35f000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f431b27f000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007f431b25f000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f431b07d000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007f431b6c4000)"
+        },
+        "rpc_version": 270004,
+        "subversion": "/Bitcoin Cash II:27.0.4/",
+        "zmq_notifications": [
+          {
+            "type": "pubhashblock",
+            "address": "tcp://127.0.0.1:28342",
+            "hwm": 1000
+          }
+        ],
+        "initial_height": 0,
+        "mined_height": 302,
+        "restarted_height": 302,
+        "retained_bestblockhash": "5ea25d3bc8566b771cb0606e881b47308c4b3d52fb3d749f96fea91dcad0ad0c",
+        "mining_descriptor": "pk(0279be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798)#gn28ywm7",
+        "pool_template_request": {
+          "capabilities": [
+            "coinbasetxn",
+            "workid",
+            "coinbase/append"
+          ],
+          "rules": [
+            "segwit"
+          ]
+        },
+        "pool_compatible_templates": [
+          {
+            "height": 1,
+            "previousblockhash": "5ac3b379cfa0600d059b007cb2b6b1b293832f6e398af62ec4e009b369e532b6",
+            "version": 536870912,
+            "rules": [
+              "csv",
+              "!segwit"
+            ],
+            "bits": "207fffff",
+            "coinbasevalue": 5000000000,
+            "sizelimit": 4000000
+          },
+          {
+            "height": 250,
+            "previousblockhash": "2057227dc981893e41edbfdee98192f8883ac7c0e010a05986eb2379e5539fce",
+            "version": 805306368,
+            "rules": [
+              "csv"
+            ],
+            "bits": "207fffff",
+            "coinbasevalue": 2500000000,
+            "sizelimit": 32000000
+          },
+          {
+            "height": 301,
+            "previousblockhash": "22fb01cc53fce3cac39f5ac485cf6cacecb1751bef287d21f204c471b347eb84",
+            "version": 805306368,
+            "rules": [
+              "csv"
+            ],
+            "bits": "207fffff",
+            "coinbasevalue": 1250000000,
+            "sizelimit": 32000000
+          },
+          {
+            "height": 303,
+            "previousblockhash": "5ea25d3bc8566b771cb0606e881b47308c4b3d52fb3d749f96fea91dcad0ad0c",
+            "version": 805306368,
+            "rules": [
+              "csv"
+            ],
+            "bits": "207fffff",
+            "coinbasevalue": 1250000000,
+            "sizelimit": 32000000
+          }
+        ],
+        "rules_height_crossed": 250,
+        "upgrade10_height_crossed": 301,
+        "post_upgrade_coinbase_version": 2,
+        "post_upgrade_coinbase_script_type": "pubkey",
+        "clean_shutdown_exit_codes": [
+          0,
+          0
+        ],
+        "network_mode": "none",
+        "host_data_mounted": false,
+        "entrypoint_executed": false
+      }
+    },
+    "arm64": {
+      "manifestDigest": "sha256:aee75024dceefe3704978ef2e0308346b4b1778064f795396c9e42f2ca1c6c57",
+      "configDigest": "sha256:8d453eeaa08cf6843c90e7ae3e74aeb4ca297b3a1936d4080503d08e3beba7fe",
+      "runtimeProof": {
+        "ok": true,
+        "image": "ghcr.io/willitmod/axebch2-node@sha256:aee75024dceefe3704978ef2e0308346b4b1778064f795396c9e42f2ca1c6c57",
+        "architecture": "arm64",
+        "native_host_architecture": "aarch64",
+        "image_id": "sha256:8d453eeaa08cf6843c90e7ae3e74aeb4ca297b3a1936d4080503d08e3beba7fe",
+        "platform_config_digest": "sha256:8d453eeaa08cf6843c90e7ae3e74aeb4ca297b3a1936d4080503d08e3beba7fe",
+        "repo_digests": [
+          "ghcr.io/willitmod/axebch2-node@sha256:aee75024dceefe3704978ef2e0308346b4b1778064f795396c9e42f2ca1c6c57"
+        ],
+        "labels": {
+          "io.willitmod.bch2.base-index": "sha256:031df736b6de4607ab26fdd686d51231f1523a9230a04944d3f922dd88fdbfdc",
+          "io.willitmod.bch2.entrypoint-sha256": "fa54a53f5c415e836f4b505ec5af4fb78a6b4a277a0a81be0d59124c81216591",
+          "io.willitmod.bch2.entrypoint-source": "23b4baa435ee10146b3dadff87c8fb3ec3789cf1",
+          "io.willitmod.bch2.runtime-base": "sha256:f90cbc4bc844a773b864c6f33300289a362b6ccd48aa014fd738578a608ca697",
+          "io.willitmod.bch2.source-archive-sha256": "67e1529b3bcf6a11567c0247980c90bcecbf238e55e0a651313a763e720402ea",
+          "io.willitmod.bch2.upstream-revision": "1658361206875c653d8ebba1277685cae6c4b0f9",
+          "io.willitmod.bch2.upstream-source": "https://github.com/BitcoincashII/bitcoincashII-core",
+          "io.willitmod.bch2.upstream-tag": "v27.0.4",
+          "org.opencontainers.image.revision": "22579d9d051b4f5dd7aac1367a260236722dd83e",
+          "org.opencontainers.image.source": "https://github.com/WillItMod/AxeBCH2_Build",
+          "org.opencontainers.image.version": "27.0.4"
+        },
+        "upstream_revision": "1658361206875c653d8ebba1277685cae6c4b0f9",
+        "upstream_tag": "v27.0.4",
+        "files": {
+          "/usr/local/bin/bitcoincashIId": {
+            "sha256": "76371d87b47693a3ab6bdaa925a85a7f3505f7e5944eae981a6f6285113ea9f3",
+            "bytes": 9773984,
+            "mode": "0755",
+            "uid": 0,
+            "gid": 0
+          },
+          "/usr/local/bin/bitcoincashII-cli": {
+            "sha256": "05d8050946c85610b6c7f69d9c6055b9581a19042ec3f0fce18e4ab5e71d2e40",
+            "bytes": 788872,
+            "mode": "0755",
+            "uid": 0,
+            "gid": 0
+          },
+          "/usr/local/bin/bch2-node-entrypoint": {
+            "sha256": "fa54a53f5c415e836f4b505ec5af4fb78a6b4a277a0a81be0d59124c81216591",
+            "bytes": 12819,
+            "mode": "0755",
+            "uid": 0,
+            "gid": 0
+          }
+        },
+        "entrypoint_matches_reviewed_source": true,
+        "binary_versions": {
+          "/usr/local/bin/bitcoincashIId": "Bitcoin Cash II version v27.0.4",
+          "/usr/local/bin/bitcoincashII-cli": "Bitcoin Cash II RPC client version v27.0.4"
+        },
+        "shared_libraries": {
+          "/usr/local/bin/bitcoincashIId": "linux-vdso.so.1 (0x0000ffdd74b0c000)\n\tlibminiupnpc.so.17 => /lib/aarch64-linux-gnu/libminiupnpc.so.17 (0x0000ffdd74120000)\n\tlibnatpmp.so.1 => /lib/aarch64-linux-gnu/libnatpmp.so.1 (0x0000ffdd740f0000)\n\tlibevent_pthreads-2.1.so.7 => /lib/aarch64-linux-gnu/libevent_pthreads-2.1.so.7 (0x0000ffdd740c0000)\n\tlibevent-2.1.so.7 => /lib/aarch64-linux-gnu/libevent-2.1.so.7 (0x0000ffdd74040000)\n\tlibzmq.so.5 => /lib/aarch64-linux-gnu/libzmq.so.5 (0x0000ffdd73f70000)\n\tlibstdc++.so.6 => /lib/aarch64-linux-gnu/libstdc++.so.6 (0x0000ffdd73d50000)\n\tlibm.so.6 => /lib/aarch64-linux-gnu/libm.so.6 (0x0000ffdd73ca0000)\n\tlibgcc_s.so.1 => /lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000ffdd73c60000)\n\tlibc.so.6 => /lib/aarch64-linux-gnu/libc.so.6 (0x0000ffdd73ab0000)\n\t/lib/ld-linux-aarch64.so.1 (0x0000ffdd74ac0000)\n\tlibevent_core-2.1.so.7 => /lib/aarch64-linux-gnu/libevent_core-2.1.so.7 (0x0000ffdd73a50000)\n\tlibbsd.so.0 => /lib/aarch64-linux-gnu/libbsd.so.0 (0x0000ffdd73a10000)\n\tlibsodium.so.23 => /lib/aarch64-linux-gnu/libsodium.so.23 (0x0000ffdd739b0000)\n\tlibpgm-5.3.so.0 => /lib/aarch64-linux-gnu/libpgm-5.3.so.0 (0x0000ffdd73940000)\n\tlibnorm.so.1 => /lib/aarch64-linux-gnu/libnorm.so.1 (0x0000ffdd73800000)\n\tlibgssapi_krb5.so.2 => /lib/aarch64-linux-gnu/libgssapi_krb5.so.2 (0x0000ffdd73790000)\n\tlibmd.so.0 => /lib/aarch64-linux-gnu/libmd.so.0 (0x0000ffdd73760000)\n\tlibpthread.so.0 => /lib/aarch64-linux-gnu/libpthread.so.0 (0x0000ffdd73730000)\n\tlibkrb5.so.3 => /lib/aarch64-linux-gnu/libkrb5.so.3 (0x0000ffdd73640000)\n\tlibk5crypto.so.3 => /lib/aarch64-linux-gnu/libk5crypto.so.3 (0x0000ffdd735f0000)\n\tlibcom_err.so.2 => /lib/aarch64-linux-gnu/libcom_err.so.2 (0x0000ffdd735c0000)\n\tlibkrb5support.so.0 => /lib/aarch64-linux-gnu/libkrb5support.so.0 (0x0000ffdd73590000)\n\tlibkeyutils.so.1 => /lib/aarch64-linux-gnu/libkeyutils.so.1 (0x0000ffdd73560000)\n\tlibresolv.so.2 => /lib/aarch64-linux-gnu/libresolv.so.2 (0x0000ffdd73530000)",
+          "/usr/local/bin/bitcoincashII-cli": "linux-vdso.so.1 (0x0000fffe45c0a000)\n\tlibevent-2.1.so.7 => /lib/aarch64-linux-gnu/libevent-2.1.so.7 (0x0000fffe45a60000)\n\tlibstdc++.so.6 => /lib/aarch64-linux-gnu/libstdc++.so.6 (0x0000fffe45840000)\n\tlibm.so.6 => /lib/aarch64-linux-gnu/libm.so.6 (0x0000fffe45790000)\n\tlibgcc_s.so.1 => /lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000fffe45750000)\n\tlibc.so.6 => /lib/aarch64-linux-gnu/libc.so.6 (0x0000fffe455a0000)\n\t/lib/ld-linux-aarch64.so.1 (0x0000fffe45bc0000)"
+        },
+        "rpc_version": 270004,
+        "subversion": "/Bitcoin Cash II:27.0.4/",
+        "zmq_notifications": [
+          {
+            "type": "pubhashblock",
+            "address": "tcp://127.0.0.1:28342",
+            "hwm": 1000
+          }
+        ],
+        "initial_height": 0,
+        "mined_height": 302,
+        "restarted_height": 302,
+        "retained_bestblockhash": "58e423e309c69314bd1b9080e06ef16e6cdb3830754c3076445907333b38eb6d",
+        "mining_descriptor": "pk(0279be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798)#gn28ywm7",
+        "pool_template_request": {
+          "capabilities": [
+            "coinbasetxn",
+            "workid",
+            "coinbase/append"
+          ],
+          "rules": [
+            "segwit"
+          ]
+        },
+        "pool_compatible_templates": [
+          {
+            "height": 1,
+            "previousblockhash": "5ac3b379cfa0600d059b007cb2b6b1b293832f6e398af62ec4e009b369e532b6",
+            "version": 536870912,
+            "rules": [
+              "csv",
+              "!segwit"
+            ],
+            "bits": "207fffff",
+            "coinbasevalue": 5000000000,
+            "sizelimit": 4000000
+          },
+          {
+            "height": 250,
+            "previousblockhash": "369873cde1a4a06ca01961bb8ed61b8a6245ab292ae597673d4f6015ab36ed7c",
+            "version": 805306368,
+            "rules": [
+              "csv"
+            ],
+            "bits": "207fffff",
+            "coinbasevalue": 2500000000,
+            "sizelimit": 32000000
+          },
+          {
+            "height": 301,
+            "previousblockhash": "14cd25507d7339124f843bf90862cd7f876dd39741adb3cc7bb92c9c547e9c31",
+            "version": 805306368,
+            "rules": [
+              "csv"
+            ],
+            "bits": "207fffff",
+            "coinbasevalue": 1250000000,
+            "sizelimit": 32000000
+          },
+          {
+            "height": 303,
+            "previousblockhash": "58e423e309c69314bd1b9080e06ef16e6cdb3830754c3076445907333b38eb6d",
+            "version": 805306368,
+            "rules": [
+              "csv"
+            ],
+            "bits": "207fffff",
+            "coinbasevalue": 1250000000,
+            "sizelimit": 32000000
+          }
+        ],
+        "rules_height_crossed": 250,
+        "upgrade10_height_crossed": 301,
+        "post_upgrade_coinbase_version": 2,
+        "post_upgrade_coinbase_script_type": "pubkey",
+        "clean_shutdown_exit_codes": [
+          0,
+          0
+        ],
+        "network_mode": "none",
+        "host_data_mounted": false,
+        "entrypoint_executed": false
+      }
+    }
+  }
+}
